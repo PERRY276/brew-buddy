@@ -1,0 +1,3 @@
+- id: kb-036
+  topic: health-safety
+  text: Sleep and late-day caffeine tip: caffeine has an average half-life of 5–6 hours in most adults, so drinking cold brew (150 mg caffeine) within 6–8 hours of bedtime may affect sleep. For sleep disorders or sensitivity, please consult your doctor.

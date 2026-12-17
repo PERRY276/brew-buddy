@@ -1,0 +1,3 @@
+- id: kb-006
+  topic: products
+  text: Daily Brew Classic Cold Brew (200 ml x 6 pack) costs ₹540 (MRP ₹600). Made with 100% single-origin Chikmagalur Arabica coffee and RO purified water, with zero added sugar, no preservatives, and ~5 kcal per bottle. Tasting notes: dark chocolate and caramel with low acidity.

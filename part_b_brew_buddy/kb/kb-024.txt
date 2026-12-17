@@ -1,0 +1,3 @@
+- id: kb-024
+  topic: storage
+  text: Cold-chain shipping and warm bottles: cold brew packs ship with insulated liners and food-grade gel packs. Because unopened bottles are flash-pasteurized and vacuum-sealed, arriving cool or at room temperature (up to 25°C) during transit is safe—refrigerate at 2–6°C immediately. Do not consume if the tamper cap is popped or leaking.

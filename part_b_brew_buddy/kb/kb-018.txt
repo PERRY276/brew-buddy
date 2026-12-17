@@ -1,0 +1,3 @@
+- id: kb-018
+  topic: health-safety
+  text: All Daily Brew coffees are vegan, gluten-free, dairy-free, and contain zero added sugar. Hazelnut Cold Brew uses natural hazelnut flavour extract—customers with tree-nut allergies should check the bottle allergen warning or avoid it.

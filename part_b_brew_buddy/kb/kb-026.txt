@@ -1,0 +1,3 @@
+- id: kb-026
+  topic: orders
+  text: Payment options and GST invoices: we accept UPI (GPay, PhonePe, Paytm), credit/debit cards, netbanking, wallets, and Cash on Delivery (₹30 COD fee). An automated GST tax invoice is emailed once your order ships; enter your GSTIN at checkout if ordering for a business.

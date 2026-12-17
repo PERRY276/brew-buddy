@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Environment & Secrets
+.env
+
+# Local SQLite / runtime cache (can be regenerated via generate_data.py / start.py)
+*.db
+cache_store.json
+.eval_temp_cache.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db

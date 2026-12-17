@@ -1,0 +1,3 @@
+- id: kb-031
+  topic: caffeine
+  text: Acidity and caffeine comparison: cold-steeping extracts ~60% less acid than hot coffee, making Daily Brew cold brew gentler on the stomach. One 200 ml bottle (~150 mg caffeine) equals roughly a double shot of espresso (~130–150 mg) or 2.5 cups of our instant coffee (60 mg per cup).

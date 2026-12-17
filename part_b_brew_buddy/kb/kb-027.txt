@@ -1,0 +1,3 @@
+- id: kb-027
+  topic: orders
+  text: Returned to Origin (RTO) and failed delivery: courier partners make up to 3 delivery attempts via phone/OTP. If a parcel is returned to origin (RTO), share your order number with support to choose either a free reshipment or a full refund.

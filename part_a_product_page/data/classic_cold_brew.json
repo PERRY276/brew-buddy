@@ -1,0 +1,81 @@
+{
+  "id": "classic-cold-brew-6pk",
+  "title": "Daily Brew Classic Cold Brew, 200 ml × 6 pack",
+  "subtitle": "Slow-steeped 16 hours · 100% Chikmagalur Arabica · Zero added sugar",
+  "badge": "Bestseller",
+  "price_inr": 540,
+  "mrp_inr": 600,
+  "pack_info": "6 × 200 ml Ready-to-Drink Glass Bottles",
+  "accent_color": "#6f4e37",
+  "hero_visual": {
+    "tag": "16-HR COLD STEEP",
+    "bottle_label": "CLASSIC",
+    "volume": "200 ml × 6",
+    "tasting_notes": ["Dark Chocolate", "Caramel", "Low Acidity"]
+  },
+  "benefits": [
+    {
+      "icon": "⚡",
+      "title": "Clean 150 mg Natural Caffeine",
+      "description": "Smooth, steady focus without the jitters or mid-afternoon sugar crash."
+    },
+    {
+      "icon": "🧊",
+      "title": "60% Less Acidity Than Hot Coffee",
+      "description": "Steeped cold for 16 hours so it stays silky, gentle on the stomach, and naturally sweet."
+    },
+    {
+      "icon": "🌿",
+      "title": "Zero Sugar, Zero Preservatives",
+      "description": "Just single-origin Chikmagalur Arabica and RO water—5 kcal per bottle."
+    }
+  ],
+  "ingredients": "RO Purified Water, 100% Single-Origin Arabica Coffee (Chikmagalur, Karnataka). Contains no added sugar, artificial flavours, dairy, or preservatives.",
+  "how_to_serve": [
+    "Chill at 2–6°C before opening (never freeze).",
+    "Shake gently—natural coffee sediment may settle.",
+    "Pour over a tall glass of ice and sip straight, or top with 50 ml oat/dairy milk."
+  ],
+  "faqs": [
+    {
+      "q": "How long does it last in the fridge?",
+      "a": "Unopened bottles stay fresh for 90 days when refrigerated at 2–6°C. Once opened, finish within 7 days."
+    },
+    {
+      "q": "Do I need to dilute it with water?",
+      "a": "No! Each 200 ml bottle is ready-to-drink. You can add ice or a splash of milk if you prefer it lighter."
+    },
+    {
+      "q": "How much caffeine is in one bottle?",
+      "a": "Each 200 ml bottle contains roughly 150 mg of natural caffeine—about 1.5× a standard cup of hot filter coffee."
+    },
+    {
+      "q": "Is it vegan and sugar-free?",
+      "a": "Yes. Daily Brew Classic Cold Brew is 100% vegan, gluten-free, dairy-free, and has zero added sugar."
+    }
+  ],
+  "reviews": {
+    "average_rating": 4.8,
+    "total_count": 342,
+    "items": [
+      {
+        "author": "Ananya M.",
+        "city": "Bengaluru",
+        "rating": 5,
+        "text": "Replaced my ₹280 cafe iced Americano habit. Super smooth, zero bitterness even black."
+      },
+      {
+        "author": "Vikram S.",
+        "city": "Mumbai",
+        "rating": 5,
+        "text": "Bottle arrived chilled and well packed. Love that there's no hidden sugar."
+      },
+      {
+        "author": "Rhea K.",
+        "city": "Delhi",
+        "rating": 4,
+        "text": "Great pre-workout caffeine kick! Wish you sold a 12-pack subscription too."
+      }
+    ]
+  }
+}

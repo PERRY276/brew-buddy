@@ -1,0 +1,3 @@
+- id: kb-029
+  topic: offers
+  text: Gifting and corporate hampers: free printed gift notes can be added in the cart. Corporate, event, and wedding orders of 10+ gift boxes receive custom sleeves and 12–20% volume discounts—contact support for a quote. Only one promo code can be applied per order.

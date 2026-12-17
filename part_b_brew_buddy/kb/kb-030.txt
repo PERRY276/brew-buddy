@@ -1,0 +1,3 @@
+- id: kb-030
+  topic: products
+  text: Packaging and sustainability: Daily Brew cold brew comes in 100% recyclable 200 ml amber glass bottles (protecting coffee flavour from UV light) packed in FSC-certified corrugated inserts. Our 250 g bean bags include a one-way degassing valve and resealable zip lock to preserve aroma.

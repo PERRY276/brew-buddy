@@ -1,0 +1,3 @@
+- id: kb-023
+  topic: brewing
+  text: Grind guide for 250 g coffee packs: Whole Bean is best if you own a burr grinder; Coarse grind suits French press, cold brew, and channi; Medium grind suits pour-over (V60) and AeroPress; Fine grind suits South Indian filter, Moka pot, and home espresso machines.

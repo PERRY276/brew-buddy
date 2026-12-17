@@ -1,0 +1,3 @@
+- id: kb-040
+  topic: health-safety
+  text: Quality and FSSAI certification: all Daily Brew products are FSSAI-licensed, bottled in an ISO-22000 certified facility in Bengaluru, and batch-tested by NABL-accredited labs for microbiological safety and zero heavy-metal contamination.

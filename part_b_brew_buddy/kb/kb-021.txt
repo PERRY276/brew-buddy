@@ -1,0 +1,3 @@
+- id: kb-021
+  topic: brewing
+  text: Troubleshooting home cold brew: if it tastes sour or watery, steep longer (16–18 hours) or use slightly more coffee (1:7 ratio). If it tastes bitter or muddy, the grind is too fine or steeped too long—switch to a coarse sea-salt grind, steep 12 hours, and double-strain through a paper filter.

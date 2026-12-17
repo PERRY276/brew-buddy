@@ -1,0 +1,39 @@
+{
+  "IN": {
+    "country_name": "India",
+    "currency": "INR",
+    "currency_symbol": "₹",
+    "languages": ["en", "hi-Latn"],
+    "delivery_sla": "Ships in 1–2 business days; delivery takes 3–7 business days depending on pin code.",
+    "free_shipping_threshold": 499,
+    "shipping_fee": 49,
+    "cod_available": true,
+    "cod_fee": 30,
+    "support_channel": "WhatsApp & Email (support@dailybrew.in)",
+    "prices": {
+      "classic_cold_brew_6pk": 540,
+      "hazelnut_cold_brew_6pk": 599,
+      "beans_250g": 399,
+      "instant_100g": 249
+    }
+  },
+  "AE": {
+    "country_name": "UAE (Dubai)",
+    "currency": "AED",
+    "currency_symbol": "AED ",
+    "languages": ["en", "ar"],
+    "delivery_sla": "Same-day delivery in Dubai for orders before 2 PM GST; 1–2 business days across other Emirates.",
+    "free_shipping_threshold": 100,
+    "shipping_fee": 15,
+    "cod_available": true,
+    "cod_fee": 10,
+    "support_channel": "WhatsApp & Email (dubai-support@dailybrew.ae)",
+    "prices": {
+      "classic_cold_brew_6pk": 49,
+      "hazelnut_cold_brew_6pk": 54,
+      "beans_250g": 39,
+      "instant_100g": 25
+    },
+    "reply_language_instruction": "Respond in the customer's language (English or Arabic). Use AED for all prices."
+  }
+}

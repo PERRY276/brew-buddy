@@ -1,0 +1,501 @@
+ticket_id,customer_phone,created_at,channel,message,status
+T501,9876500011,2026-11-26T11:00:00,whatsapp,where is my order??,open
+T502,9876500033,2026-11-26T12:30:00,email,"I never got my coffee, refund please",open
+T503,9876500011,2026-12-15T09:15:00,email,Still waiting on my cold brew update from last week!,open
+T504,7086918194,2026-12-14T06:30:00,email,Can I change my delivery address before dispatch?,open
+T505,9773590554,2026-12-07T12:30:00,instagram,App says delivered but security guard doesn't have it,open
+T506,9674637055,2026-12-08T10:30:00,whatsapp,"Tracking hasn't updated in 4 days, where is my parcel?",open
+T507,9928965255,2026-12-10T19:30:00,instagram,Order shipped over a week ago and still not delivered!,resolved
+T508,9012612210,2026-12-15T19:30:00,email,Missing Instant Coffee jar from my split shipment,open
+T509,8860246656,2026-12-12T14:30:00,email,Please reship my returned order to office address,open
+T510,8052379525,2026-12-14T01:30:00,whatsapp,Got my box but one bottle leaked during transit,resolved
+T511,9848255107,2026-12-13T11:30:00,email,Order shipped over a week ago and still not delivered!,open
+T512,9875547434,2026-12-11T12:30:00,instagram,Got my box but one bottle leaked during transit,open
+T513,9655661243,2026-12-13T14:30:00,email,"Need this before the weekend, please dispatch asap",resolved
+T514,9084938356,2026-12-13T17:30:00,instagram,App says delivered but security guard doesn't have it,resolved
+T515,8049822568,2026-12-07T18:30:00,email,Refund not received yet for returned parcel,resolved
+T516,9918902725,2026-12-10T21:30:00,whatsapp,"Tracking hasn't updated in 4 days, where is my parcel?",open
+T517,9894637893,2026-12-15T03:30:00,instagram,Missing Instant Coffee jar from my split shipment,open
+T518,9751162347,2026-12-11T20:30:00,whatsapp,Please reship my returned order to office address,open
+T519,8023899361,2026-12-10T18:30:00,email,Please reship my returned order to office address,open
+T520,9957028091,2026-12-08T17:30:00,instagram,Order shipped over a week ago and still not delivered!,open
+T521,9083897088,2026-12-14T11:30:00,instagram,Missing Instant Coffee jar from my split shipment,open
+T522,8842527071,2026-12-13T06:30:00,email,"Courier says delayed, can you check my shipment?",open
+T523,9840678848,2026-12-16T22:30:00,instagram,"Placed an order on guest checkout with another number, can you check?",open
+T524,9094155184,2026-12-12T04:30:00,instagram,App says delivered but security guard doesn't have it,resolved
+T525,7048879526,2026-12-13T01:30:00,whatsapp,"Hi, placed my order 2 days ago, has it shipped yet?",open
+T526,9143467480,2026-12-16T13:30:00,instagram,Order shipped over a week ago and still not delivered!,resolved
+T527,9191263960,2026-12-09T09:30:00,instagram,Got my box but one bottle leaked during transit,open
+T528,9831742644,2026-12-16T20:30:00,instagram,Got my box but one bottle leaked during transit,open
+T529,9776509567,2026-12-15T10:30:00,instagram,App says delivered but security guard doesn't have it,open
+T530,8049822568,2026-12-07T19:30:00,email,Please reship my returned order to office address,open
+T531,9927096116,2026-12-12T04:30:00,whatsapp,"Courier says delayed, can you check my shipment?",open
+T532,8889048335,2026-12-10T17:30:00,whatsapp,"Courier never called and marked RTO, please resend or refund",open
+T533,8022797331,2026-12-07T15:30:00,whatsapp,"Courier says delayed, can you check my shipment?",open
+T534,9614069642,2026-12-12T01:30:00,whatsapp,Got my box but one bottle leaked during transit,open
+T535,9830133830,2026-12-13T05:30:00,whatsapp,Got my box but one bottle leaked during transit,resolved
+T536,7083427796,2026-12-12T17:30:00,whatsapp,Missing Instant Coffee jar from my split shipment,open
+T537,9750518712,2026-12-13T05:30:00,instagram,"Tracking hasn't updated in 4 days, where is my parcel?",open
+T538,9674637055,2026-12-10T18:30:00,email,Order shipped over a week ago and still not delivered!,open
+T539,9916839113,2026-12-07T18:30:00,instagram,"Tracking hasn't updated in 4 days, where is my parcel?",open
+T540,9018692014,2026-12-16T04:30:00,whatsapp,"Delivered to wrong flat, please help",open
+T541,9079389829,2026-12-15T01:30:00,instagram,"Delivered to wrong flat, please help",open
+T542,9636869304,2026-12-09T11:30:00,email,Refund not received yet for returned parcel,open
+T543,8049822568,2026-12-12T20:30:00,instagram,Order got returned to origin without a delivery attempt!,open
+T544,8866923671,2026-12-15T02:30:00,instagram,"Delivered to wrong flat, please help",open
+T545,9713471317,2026-12-08T22:30:00,whatsapp,"Courier says delayed, can you check my shipment?",open
+T546,7048042061,2026-12-07T01:30:00,instagram,"Hi, placed my order 2 days ago, has it shipped yet?",open
+T547,9992535681,2026-12-08T18:30:00,whatsapp,Got my box but one bottle leaked during transit,open
+T548,8087496616,2026-12-14T09:30:00,email,"Delivered to wrong flat, please help",resolved
+T549,9716944806,2026-12-14T21:30:00,instagram,Missing Instant Coffee jar from my split shipment,open
+T550,7067269299,2026-12-16T18:30:00,whatsapp,"Delivered to wrong flat, please help",resolved
+T551,7013026732,2026-12-11T06:30:00,whatsapp,Missing Instant Coffee jar from my split shipment,resolved
+T552,9778937715,2026-12-16T12:30:00,whatsapp,Missing Instant Coffee jar from my split shipment,open
+T553,9993086620,2026-12-13T08:30:00,email,"Tracking hasn't updated in 4 days, where is my parcel?",open
+T554,9777186586,2026-12-08T07:30:00,instagram,"Need this before the weekend, please dispatch asap",open
+T555,9940795724,2026-12-16T02:30:00,instagram,"Courier never called and marked RTO, please resend or refund",open
+T556,8853533790,2026-12-09T21:30:00,email,Missing Instant Coffee jar from my split shipment,open
+T557,9986154619,2026-12-13T01:30:00,whatsapp,"Hi, placed my order 2 days ago, has it shipped yet?",resolved
+T558,8029113736,2026-12-12T21:30:00,email,Can I change my delivery address before dispatch?,open
+T559,7029761403,2026-12-08T03:30:00,instagram,"Delivered to wrong flat, please help",open
+T560,8887840078,2026-12-10T06:30:00,email,"Tracking hasn't updated in 4 days, where is my parcel?",open
+T561,9731983035,2026-12-08T07:30:00,email,Got my box but one bottle leaked during transit,open
+T562,9617158964,2026-12-10T06:30:00,instagram,Got my box but one bottle leaked during transit,open
+T563,9728300985,2026-12-08T08:30:00,instagram,Got my box but one bottle leaked during transit,open
+T564,9619180999,2026-12-08T19:30:00,whatsapp,Missing Instant Coffee jar from my split shipment,open
+T565,9716944806,2026-12-14T22:30:00,whatsapp,Got my box but one bottle leaked during transit,open
+T566,7074153408,2026-12-08T21:30:00,email,"Courier says delayed, can you check my shipment?",open
+T567,9125949661,2026-12-07T22:30:00,email,App says delivered but security guard doesn't have it,open
+T568,8046711068,2026-12-12T09:30:00,email,Order shipped over a week ago and still not delivered!,open
+T569,9986154619,2026-12-14T06:30:00,whatsapp,Can I change my delivery address before dispatch?,open
+T570,9111891007,2026-12-09T06:30:00,whatsapp,Order shipped over a week ago and still not delivered!,open
+T571,9734681567,2026-12-07T13:30:00,whatsapp,"Need this before the weekend, please dispatch asap",open
+T572,8871515313,2026-12-14T23:30:00,whatsapp,Where is my coffee order? Taking too long,open
+T573,9758142922,2026-12-14T03:30:00,instagram,App says delivered but security guard doesn't have it,open
+T574,8048204284,2026-12-11T13:30:00,whatsapp,Got my box but one bottle leaked during transit,resolved
+T575,9646547147,2026-12-08T20:30:00,email,Refund not received yet for returned parcel,resolved
+T576,8012013101,2026-12-11T14:30:00,whatsapp,Got my box but one bottle leaked during transit,open
+T577,9127455344,2026-12-07T07:30:00,whatsapp,Order shipped over a week ago and still not delivered!,open
+T578,8090715356,2026-12-08T18:30:00,whatsapp,Missing Instant Coffee jar from my split shipment,resolved
+T579,9732803342,2026-12-15T00:30:00,whatsapp,Got my box but one bottle leaked during transit,resolved
+T580,9754126403,2026-12-08T21:30:00,instagram,"Need this before the weekend, please dispatch asap",open
+T581,9111891007,2026-12-11T16:30:00,instagram,"Tracking hasn't updated in 4 days, where is my parcel?",open
+T582,9637246265,2026-12-14T01:30:00,whatsapp,App says delivered but security guard doesn't have it,open
+T583,9944157273,2026-12-10T12:30:00,whatsapp,Missing Instant Coffee jar from my split shipment,open
+T584,8053396592,2026-12-12T15:30:00,instagram,"Hi, placed my order 2 days ago, has it shipped yet?",open
+T585,7024381850,2026-12-16T15:30:00,whatsapp,Can I change my delivery address before dispatch?,open
+T586,7083567764,2026-12-14T13:30:00,email,"Delivered to wrong flat, please help",resolved
+T587,9844183881,2026-12-11T17:30:00,whatsapp,"Placed an order on guest checkout with another number, can you check?",open
+T588,9079832839,2026-12-12T16:30:00,instagram,Got my box but one bottle leaked during transit,open
+T589,9192304199,2026-12-10T22:30:00,whatsapp,"Delivered to wrong flat, please help",open
+T590,9190497815,2026-12-13T13:30:00,whatsapp,Missing Instant Coffee jar from my split shipment,open
+T591,9770113815,2026-12-15T07:30:00,instagram,Order shipped over a week ago and still not delivered!,open
+T592,8871987802,2026-12-11T18:30:00,whatsapp,Order shipped over a week ago and still not delivered!,open
+T593,9656359602,2026-12-15T14:30:00,email,App says delivered but security guard doesn't have it,open
+T594,9729631681,2026-12-08T23:30:00,whatsapp,"Hi, placed my order 2 days ago, has it shipped yet?",open
+T595,9835687882,2026-12-07T15:30:00,instagram,Can I change my delivery address before dispatch?,open
+T596,9136421821,2026-12-13T03:30:00,whatsapp,Missing Instant Coffee jar from my split shipment,open
+T597,9136110511,2026-12-06T23:30:00,whatsapp,"Courier says delayed, can you check my shipment?",resolved
+T598,9738253814,2026-12-11T11:30:00,instagram,Missing Instant Coffee jar from my split shipment,open
+T599,7073957318,2026-12-12T17:30:00,whatsapp,"Courier says delayed, can you check my shipment?",resolved
+T600,9720141335,2026-12-11T07:30:00,whatsapp,App says delivered but security guard doesn't have it,resolved
+T601,8838255743,2026-12-16T15:30:00,whatsapp,Order shipped over a week ago and still not delivered!,open
+T602,9970992556,2026-12-09T20:30:00,whatsapp,"Delivered to wrong flat, please help",open
+T603,9940795724,2026-12-09T09:30:00,instagram,"Courier never called and marked RTO, please resend or refund",resolved
+T604,9720433775,2026-12-13T03:30:00,whatsapp,Where is my coffee order? Taking too long,open
+T605,9920964937,2026-12-13T16:30:00,instagram,"Hi, placed my order 2 days ago, has it shipped yet?",open
+T606,9644180200,2026-12-09T21:30:00,instagram,Order got returned to origin without a delivery attempt!,open
+T607,9137602169,2026-12-14T17:30:00,instagram,Missing Instant Coffee jar from my split shipment,open
+T608,9932645646,2026-12-13T03:30:00,instagram,"Courier says delayed, can you check my shipment?",open
+T609,8858403796,2026-12-15T04:30:00,email,Missing Instant Coffee jar from my split shipment,open
+T610,9877798196,2026-12-14T12:30:00,instagram,"Tracking hasn't updated in 4 days, where is my parcel?",resolved
+T611,9189531389,2026-12-16T07:30:00,instagram,App says delivered but security guard doesn't have it,open
+T612,9718844810,2026-12-14T02:30:00,email,Where is my coffee order? Taking too long,open
+T613,9624852092,2026-12-13T00:30:00,email,Where is my coffee order? Taking too long,resolved
+T614,9065194233,2026-12-15T05:30:00,email,"Delivered to wrong flat, please help",open
+T615,8021201866,2026-12-08T05:30:00,email,Missing Instant Coffee jar from my split shipment,open
+T616,9778937715,2026-12-10T10:30:00,instagram,Got my box but one bottle leaked during transit,open
+T617,9829937209,2026-12-09T02:30:00,instagram,Missing Instant Coffee jar from my split shipment,resolved
+T618,9194877532,2026-12-09T21:30:00,email,"Courier says delayed, can you check my shipment?",open
+T619,9199663935,2026-12-14T08:30:00,whatsapp,App says delivered but security guard doesn't have it,open
+T620,9639153182,2026-12-08T01:30:00,email,Can I change my delivery address before dispatch?,open
+T621,9824198996,2026-12-16T00:30:00,email,where is my order?? still showing packed,open
+T622,9067539664,2026-12-09T08:30:00,whatsapp,Where is my coffee order? Taking too long,resolved
+T623,9068145643,2026-12-11T19:30:00,email,Missing Instant Coffee jar from my split shipment,resolved
+T624,9067539664,2026-12-15T22:30:00,email,Where is my coffee order? Taking too long,open
+T625,8812066517,2026-12-16T18:30:00,instagram,Order shipped over a week ago and still not delivered!,resolved
+T626,9120958287,2026-12-13T08:30:00,whatsapp,Missing Instant Coffee jar from my split shipment,resolved
+T627,9985429446,2026-12-15T12:30:00,email,Order got returned to origin without a delivery attempt!,open
+T628,9632321406,2026-12-15T22:30:00,instagram,App says delivered but security guard doesn't have it,open
+T629,8014515519,2026-12-16T15:30:00,email,Where is my coffee order? Taking too long,resolved
+T630,9642505523,2026-12-16T18:30:00,email,Can I change my delivery address before dispatch?,open
+T631,8058347686,2026-12-10T17:30:00,email,Got my box but one bottle leaked during transit,resolved
+T632,9082242295,2026-12-12T10:30:00,whatsapp,"Delivered to wrong flat, please help",resolved
+T633,8823844132,2026-12-09T05:30:00,whatsapp,"Courier says delayed, can you check my shipment?",open
+T634,9099264763,2026-12-15T06:30:00,email,App says delivered but security guard doesn't have it,open
+T635,9986154619,2026-12-16T00:30:00,whatsapp,where is my order?? still showing packed,open
+T636,8018983068,2026-12-11T19:30:00,instagram,where is my order?? still showing packed,resolved
+T637,7056073515,2026-12-16T09:30:00,instagram,App says delivered but security guard doesn't have it,open
+T638,9847733231,2026-12-08T18:30:00,instagram,Where is my coffee order? Taking too long,resolved
+T639,9898456661,2026-12-14T19:30:00,whatsapp,App says delivered but security guard doesn't have it,resolved
+T640,9740682745,2026-12-13T14:30:00,instagram,Missing Instant Coffee jar from my split shipment,resolved
+T641,9718214653,2026-12-08T01:30:00,email,App says delivered but security guard doesn't have it,open
+T642,9836493520,2026-12-10T06:30:00,instagram,Where is my coffee order? Taking too long,open
+T643,9832135304,2026-12-12T03:30:00,instagram,App says delivered but security guard doesn't have it,open
+T644,7099126157,2026-12-13T07:30:00,instagram,App says delivered but security guard doesn't have it,open
+T645,9057298206,2026-12-14T22:30:00,whatsapp,App says delivered but security guard doesn't have it,open
+T646,9013870620,2026-12-13T21:30:00,instagram,Where is my coffee order? Taking too long,open
+T647,7086139701,2026-12-15T09:30:00,whatsapp,Missing Instant Coffee jar from my split shipment,open
+T648,9799993786,2026-12-10T12:30:00,email,Missing Instant Coffee jar from my split shipment,open
+T649,9156304581,2026-12-15T07:30:00,whatsapp,"Need this before the weekend, please dispatch asap",open
+T650,9885582169,2026-12-09T04:30:00,instagram,"Placed an order on guest checkout with another number, can you check?",open
+T651,9142054290,2026-12-09T22:30:00,email,Got my box but one bottle leaked during transit,resolved
+T652,9079832839,2026-12-10T14:30:00,whatsapp,Got my box but one bottle leaked during transit,open
+T653,9638217508,2026-12-16T16:30:00,instagram,"Courier says delayed, can you check my shipment?",open
+T654,8048923803,2026-12-07T23:30:00,email,Missing Instant Coffee jar from my split shipment,resolved
+T655,9190772485,2026-12-14T18:30:00,whatsapp,"Delivered to wrong flat, please help",open
+T656,9820332803,2026-12-07T00:30:00,whatsapp,App says delivered but security guard doesn't have it,open
+T657,7019964693,2026-12-11T14:30:00,instagram,"Delivered to wrong flat, please help",open
+T658,9039479993,2026-12-09T16:30:00,whatsapp,"Delivered to wrong flat, please help",open
+T659,9067725168,2026-12-07T15:30:00,whatsapp,App says delivered but security guard doesn't have it,open
+T660,7095901983,2026-12-16T17:30:00,whatsapp,where is my order?? still showing packed,open
+T661,8037363392,2026-12-13T18:30:00,email,App says delivered but security guard doesn't have it,open
+T662,9766119220,2026-12-16T08:30:00,instagram,Missing Instant Coffee jar from my split shipment,resolved
+T663,8087496616,2026-12-15T20:30:00,instagram,App says delivered but security guard doesn't have it,open
+T664,7028525235,2026-12-10T07:30:00,instagram,Got my box but one bottle leaked during transit,open
+T665,8086512353,2026-12-07T23:30:00,instagram,"Delivered to wrong flat, please help",open
+T666,8073561172,2026-12-14T10:30:00,whatsapp,Got my box but one bottle leaked during transit,resolved
+T667,9777186586,2026-12-11T16:30:00,email,Can I change my delivery address before dispatch?,open
+T668,9148294101,2026-12-15T01:30:00,email,App says delivered but security guard doesn't have it,resolved
+T669,9193508867,2026-12-10T17:30:00,instagram,"Tracking hasn't updated in 4 days, where is my parcel?",open
+T670,8840029646,2026-12-15T10:30:00,whatsapp,Where is my coffee order? Taking too long,open
+T671,9649977178,2026-12-13T09:30:00,instagram,Missing Instant Coffee jar from my split shipment,open
+T672,9697298832,2026-12-08T06:30:00,instagram,Where is my coffee order? Taking too long,open
+T673,8815756988,2026-12-07T05:30:00,whatsapp,Order shipped over a week ago and still not delivered!,resolved
+T674,9777186586,2026-12-11T01:30:00,whatsapp,Can I change my delivery address before dispatch?,open
+T675,7056013806,2026-12-12T01:30:00,email,Got my box but one bottle leaked during transit,resolved
+T676,8842527071,2026-12-12T08:30:00,instagram,Where is my coffee order? Taking too long,open
+T677,9674637055,2026-12-10T14:30:00,email,"Courier says delayed, can you check my shipment?",open
+T678,8874880308,2026-12-14T20:30:00,whatsapp,Can I change my delivery address before dispatch?,resolved
+T679,9720141335,2026-12-14T01:30:00,email,Missing Instant Coffee jar from my split shipment,open
+T680,9966704595,2026-12-13T00:30:00,email,Refund not received yet for returned parcel,open
+T681,9881900644,2026-12-07T16:30:00,instagram,Missing Instant Coffee jar from my split shipment,open
+T682,9861108866,2026-12-11T03:30:00,email,"Placed an order on guest checkout with another number, can you check?",open
+T683,8834967659,2026-12-15T01:30:00,instagram,App says delivered but security guard doesn't have it,open
+T684,8031404984,2026-12-07T14:30:00,instagram,App says delivered but security guard doesn't have it,open
+T685,9815440149,2026-12-09T00:30:00,whatsapp,Missing Instant Coffee jar from my split shipment,open
+T686,9827409552,2026-12-12T08:30:00,email,"Tracking hasn't updated in 4 days, where is my parcel?",resolved
+T687,8042989230,2026-12-07T17:30:00,email,Missing Instant Coffee jar from my split shipment,open
+T688,9656542534,2026-12-10T07:30:00,instagram,Can I change my delivery address before dispatch?,open
+T689,8888783439,2026-12-07T05:30:00,instagram,"Tracking hasn't updated in 4 days, where is my parcel?",open
+T690,9133891297,2026-12-11T12:30:00,email,"Tracking hasn't updated in 4 days, where is my parcel?",open
+T691,7025057115,2026-12-15T02:30:00,instagram,Missing Instant Coffee jar from my split shipment,open
+T692,9824769811,2026-12-15T08:30:00,whatsapp,"Courier says delayed, can you check my shipment?",resolved
+T693,8019884770,2026-12-14T19:30:00,email,Please reship my returned order to office address,open
+T694,9945113084,2026-12-12T23:30:00,email,Missing Instant Coffee jar from my split shipment,open
+T695,9821883556,2026-12-12T23:30:00,whatsapp,"Placed an order on guest checkout with another number, can you check?",open
+T696,7067245242,2026-12-07T18:30:00,instagram,"Delivered to wrong flat, please help",open
+T697,9758342184,2026-12-16T02:30:00,email,"Courier says delayed, can you check my shipment?",open
+T698,8049822568,2026-12-13T18:30:00,whatsapp,"Courier never called and marked RTO, please resend or refund",open
+T699,9717013017,2026-12-14T23:30:00,email,Missing Instant Coffee jar from my split shipment,resolved
+T700,9714191406,2026-12-07T04:30:00,whatsapp,"Courier says delayed, can you check my shipment?",open
+T701,9737830953,2026-12-07T18:30:00,whatsapp,Missing Instant Coffee jar from my split shipment,open
+T702,8052884255,2026-12-15T15:30:00,email,Got my box but one bottle leaked during transit,open
+T703,9132447176,2026-12-10T18:30:00,email,"Delivered to wrong flat, please help",resolved
+T704,9774885542,2026-12-09T04:30:00,instagram,"Delivered to wrong flat, please help",open
+T705,9684833941,2026-12-07T10:30:00,whatsapp,App says delivered but security guard doesn't have it,resolved
+T706,9886992939,2026-12-14T19:30:00,email,"Placed an order on guest checkout with another number, can you check?",open
+T707,9655286295,2026-12-09T14:30:00,whatsapp,Missing Instant Coffee jar from my split shipment,open
+T708,8037595424,2026-12-07T08:30:00,whatsapp,"Delivered to wrong flat, please help",resolved
+T709,8829857905,2026-12-11T08:30:00,instagram,Order got returned to origin without a delivery attempt!,open
+T710,9098656315,2026-12-07T03:30:00,whatsapp,Can I change my delivery address before dispatch?,open
+T711,9893086849,2026-12-12T15:30:00,whatsapp,"Delivered to wrong flat, please help",open
+T712,9683307318,2026-12-14T23:30:00,email,"Courier never called and marked RTO, please resend or refund",open
+T713,9046521017,2026-12-15T12:30:00,whatsapp,Got my box but one bottle leaked during transit,resolved
+T714,9041370393,2026-12-16T10:30:00,whatsapp,App says delivered but security guard doesn't have it,resolved
+T715,9193591333,2026-12-10T08:30:00,whatsapp,Missing Instant Coffee jar from my split shipment,open
+T716,9070965894,2026-12-15T08:30:00,email,"Courier says delayed, can you check my shipment?",open
+T717,8063270927,2026-12-12T09:30:00,email,App says delivered but security guard doesn't have it,open
+T718,9672798280,2026-12-12T13:30:00,whatsapp,Missing Instant Coffee jar from my split shipment,open
+T719,7098156981,2026-12-07T18:30:00,instagram,Refund not received yet for returned parcel,resolved
+T720,8898490291,2026-12-11T05:30:00,email,Got my box but one bottle leaked during transit,open
+T721,8059120982,2026-12-07T22:30:00,instagram,App says delivered but security guard doesn't have it,open
+T722,9025807969,2026-12-13T04:30:00,instagram,"Need this before the weekend, please dispatch asap",open
+T723,9793379031,2026-12-15T05:30:00,instagram,Got my box but one bottle leaked during transit,resolved
+T724,9934199907,2026-12-16T13:30:00,email,App says delivered but security guard doesn't have it,open
+T725,9136568903,2026-12-16T19:30:00,email,"Hi, placed my order 2 days ago, has it shipped yet?",open
+T726,9837789096,2026-12-11T12:30:00,email,"Placed an order on guest checkout with another number, can you check?",open
+T727,9077540284,2026-12-08T14:30:00,whatsapp,Order got returned to origin without a delivery attempt!,open
+T728,9747266284,2026-12-16T07:30:00,instagram,"Courier says delayed, can you check my shipment?",open
+T729,9111891007,2026-12-12T10:30:00,instagram,Order shipped over a week ago and still not delivered!,open
+T730,9861007689,2026-12-12T06:30:00,whatsapp,"Placed an order on guest checkout with another number, can you check?",open
+T731,9836860242,2026-12-11T17:30:00,email,Missing Instant Coffee jar from my split shipment,open
+T732,8877079530,2026-12-12T07:30:00,email,Where is my coffee order? Taking too long,open
+T733,8024888885,2026-12-07T15:30:00,email,Refund not received yet for returned parcel,open
+T734,9753699242,2026-12-10T06:30:00,email,App says delivered but security guard doesn't have it,open
+T735,9684110122,2026-12-14T01:30:00,email,Refund not received yet for returned parcel,open
+T736,8076782796,2026-12-08T19:30:00,instagram,Missing Instant Coffee jar from my split shipment,open
+T737,9011208746,2026-12-08T10:30:00,instagram,"Courier says delayed, can you check my shipment?",open
+T738,9865003799,2026-12-14T05:30:00,email,Got my box but one bottle leaked during transit,open
+T739,7054825163,2026-12-08T21:30:00,instagram,"Hi, placed my order 2 days ago, has it shipped yet?",resolved
+T740,9619180999,2026-12-10T22:30:00,email,App says delivered but security guard doesn't have it,open
+T741,8057486502,2026-12-13T18:30:00,instagram,Got my box but one bottle leaked during transit,open
+T742,9727100784,2026-12-12T07:30:00,email,App says delivered but security guard doesn't have it,open
+T743,9055101353,2026-12-10T04:30:00,instagram,Got my box but one bottle leaked during transit,resolved
+T744,9073007026,2026-12-09T18:30:00,whatsapp,where is my order?? still showing packed,open
+T745,8020295365,2026-12-07T04:30:00,whatsapp,"Hi, placed my order 2 days ago, has it shipped yet?",open
+T746,9931163557,2026-12-09T06:30:00,instagram,Order shipped over a week ago and still not delivered!,open
+T747,9194078753,2026-12-16T09:30:00,email,Can I change my delivery address before dispatch?,open
+T748,9916758413,2026-12-08T11:30:00,instagram,App says delivered but security guard doesn't have it,open
+T749,9663303711,2026-12-13T05:30:00,whatsapp,Can I change my delivery address before dispatch?,open
+T750,8062008732,2026-12-15T22:30:00,whatsapp,Got my box but one bottle leaked during transit,open
+T751,9744590103,2026-12-07T14:30:00,email,"Tracking hasn't updated in 4 days, where is my parcel?",open
+T752,9972272153,2026-12-14T09:30:00,email,"Courier says delayed, can you check my shipment?",open
+T753,9175053908,2026-12-14T15:30:00,instagram,Missing Instant Coffee jar from my split shipment,open
+T754,8010542424,2026-12-12T12:30:00,email,"Delivered to wrong flat, please help",resolved
+T755,9058646911,2026-12-08T06:30:00,email,Missing Instant Coffee jar from my split shipment,open
+T756,7088321575,2026-12-08T20:30:00,email,App says delivered but security guard doesn't have it,open
+T757,9051288247,2026-12-11T11:30:00,whatsapp,App says delivered but security guard doesn't have it,open
+T758,9079832839,2026-12-13T18:30:00,instagram,"Delivered to wrong flat, please help",open
+T759,9833513858,2026-12-08T07:30:00,whatsapp,"Courier never called and marked RTO, please resend or refund",open
+T760,9143721309,2026-12-14T16:30:00,instagram,where is my order?? still showing packed,resolved
+T761,7060095365,2026-12-12T19:30:00,instagram,Please reship my returned order to office address,resolved
+T762,9187224493,2026-12-07T15:30:00,email,"Delivered to wrong flat, please help",open
+T763,9110681401,2026-12-07T10:30:00,whatsapp,"Courier says delayed, can you check my shipment?",open
+T764,8023530374,2026-12-16T00:30:00,instagram,Can I change my delivery address before dispatch?,open
+T765,9868506890,2026-12-14T00:30:00,whatsapp,Where is my coffee order? Taking too long,open
+T766,8882558971,2026-12-09T06:30:00,whatsapp,App says delivered but security guard doesn't have it,open
+T767,9664048046,2026-12-13T05:30:00,instagram,Missing Instant Coffee jar from my split shipment,open
+T768,9812426412,2026-12-16T15:30:00,instagram,App says delivered but security guard doesn't have it,open
+T769,8846619372,2026-12-13T06:30:00,email,"Courier never called and marked RTO, please resend or refund",open
+T770,9652512063,2026-12-08T08:30:00,instagram,Can I change my delivery address before dispatch?,open
+T771,8016107051,2026-12-13T13:30:00,instagram,where is my order?? still showing packed,open
+T772,7028671226,2026-12-07T23:30:00,whatsapp,Can I change my delivery address before dispatch?,open
+T773,9855184773,2026-12-14T16:30:00,email,"Placed an order on guest checkout with another number, can you check?",open
+T774,8895534883,2026-12-16T12:30:00,email,Got my box but one bottle leaked during transit,open
+T775,9061383198,2026-12-12T09:30:00,instagram,Got my box but one bottle leaked during transit,resolved
+T776,8883493995,2026-12-14T03:30:00,whatsapp,"Hi, placed my order 2 days ago, has it shipped yet?",open
+T777,9752970127,2026-12-14T06:30:00,instagram,Refund not received yet for returned parcel,open
+T778,9891142579,2026-12-09T04:30:00,email,Got my box but one bottle leaked during transit,open
+T779,9791972671,2026-12-16T12:30:00,email,Got my box but one bottle leaked during transit,open
+T780,9138367199,2026-12-11T13:30:00,email,"Delivered to wrong flat, please help",open
+T781,9111891007,2026-12-13T17:30:00,whatsapp,"Tracking hasn't updated in 4 days, where is my parcel?",open
+T782,9940795724,2026-12-11T02:30:00,instagram,Order got returned to origin without a delivery attempt!,resolved
+T783,9086037768,2026-12-10T02:30:00,email,App says delivered but security guard doesn't have it,open
+T784,8856700424,2026-12-07T19:30:00,email,Missing Instant Coffee jar from my split shipment,open
+T785,7080017740,2026-12-12T09:30:00,email,"Courier says delayed, can you check my shipment?",open
+T786,8860577236,2026-12-15T12:30:00,instagram,"Courier says delayed, can you check my shipment?",resolved
+T787,9940795724,2026-12-12T07:30:00,instagram,"Courier never called and marked RTO, please resend or refund",open
+T788,9613029600,2026-12-13T20:30:00,instagram,"Delivered to wrong flat, please help",open
+T789,7089480943,2026-12-11T08:30:00,instagram,Missing Instant Coffee jar from my split shipment,open
+T790,9857428438,2026-12-12T22:30:00,whatsapp,"Tracking hasn't updated in 4 days, where is my parcel?",open
+T791,8875200453,2026-12-15T04:30:00,email,Where is my coffee order? Taking too long,open
+T792,9797468432,2026-12-09T18:30:00,whatsapp,Can I change my delivery address before dispatch?,resolved
+T793,9122743860,2026-12-15T14:30:00,whatsapp,Got my box but one bottle leaked during transit,resolved
+T794,8848065683,2026-12-10T10:30:00,whatsapp,"Tracking hasn't updated in 4 days, where is my parcel?",open
+T795,9741533785,2026-12-16T10:30:00,whatsapp,where is my order?? still showing packed,open
+T796,9848260107,2026-12-08T16:30:00,email,Got my box but one bottle leaked during transit,resolved
+T797,9823735682,2026-12-12T11:30:00,whatsapp,App says delivered but security guard doesn't have it,open
+T798,9961678533,2026-12-09T15:30:00,whatsapp,"Delivered to wrong flat, please help",open
+T799,9919612168,2026-12-12T18:30:00,whatsapp,"Delivered to wrong flat, please help",open
+T800,9827978174,2026-12-14T09:30:00,email,App says delivered but security guard doesn't have it,open
+T801,8047908474,2026-12-12T16:30:00,whatsapp,Where is my coffee order? Taking too long,open
+T802,9643188846,2026-12-10T16:30:00,instagram,"Delivered to wrong flat, please help",resolved
+T803,9111370583,2026-12-15T06:30:00,instagram,"Delivered to wrong flat, please help",open
+T804,8055775664,2026-12-15T11:30:00,whatsapp,Got my box but one bottle leaked during transit,open
+T805,9133156953,2026-12-10T18:30:00,email,"Hi, placed my order 2 days ago, has it shipped yet?",open
+T806,9961544387,2026-12-07T04:30:00,instagram,where is my order?? still showing packed,open
+T807,9079832839,2026-12-15T15:30:00,whatsapp,App says delivered but security guard doesn't have it,open
+T808,8884019202,2026-12-14T07:30:00,whatsapp,"Delivered to wrong flat, please help",open
+T809,9921433803,2026-12-10T12:30:00,email,Missing Instant Coffee jar from my split shipment,resolved
+T810,9020806899,2026-12-12T17:30:00,instagram,Can I change my delivery address before dispatch?,open
+T811,8844995159,2026-12-11T13:30:00,whatsapp,"Need this before the weekend, please dispatch asap",open
+T812,9018401342,2026-12-15T01:30:00,instagram,App says delivered but security guard doesn't have it,open
+T813,8818660474,2026-12-16T09:30:00,email,App says delivered but security guard doesn't have it,open
+T814,9128405148,2026-12-10T11:30:00,whatsapp,"Delivered to wrong flat, please help",open
+T815,7087356703,2026-12-09T02:30:00,whatsapp,"Delivered to wrong flat, please help",open
+T816,9127632569,2026-12-11T06:30:00,instagram,"Courier says delayed, can you check my shipment?",open
+T817,9824790853,2026-12-09T00:30:00,instagram,Where is my coffee order? Taking too long,open
+T818,9641794271,2026-12-14T04:30:00,email,where is my order?? still showing packed,resolved
+T819,9182071012,2026-12-15T17:30:00,email,"Courier says delayed, can you check my shipment?",open
+T820,9957028091,2026-12-07T09:30:00,instagram,"Courier says delayed, can you check my shipment?",open
+T821,9163639616,2026-12-14T20:30:00,email,Where is my coffee order? Taking too long,open
+T822,8840006115,2026-12-13T04:30:00,whatsapp,App says delivered but security guard doesn't have it,open
+T823,9949824417,2026-12-16T09:30:00,email,Can I change my delivery address before dispatch?,resolved
+T824,9993271615,2026-12-16T18:30:00,email,"Tracking hasn't updated in 4 days, where is my parcel?",open
+T825,9818543139,2026-12-12T09:30:00,instagram,"Tracking hasn't updated in 4 days, where is my parcel?",open
+T826,8823560769,2026-12-16T17:30:00,email,Can I change my delivery address before dispatch?,open
+T827,9694826578,2026-12-08T13:30:00,email,"Delivered to wrong flat, please help",resolved
+T828,9619180999,2026-12-14T07:30:00,instagram,Missing Instant Coffee jar from my split shipment,open
+T829,9827409552,2026-12-07T08:30:00,email,Where is my coffee order? Taking too long,open
+T830,7065598960,2026-12-09T05:30:00,email,where is my order?? still showing packed,open
+T831,9181182754,2026-12-11T06:30:00,email,App says delivered but security guard doesn't have it,resolved
+T832,9748668850,2026-12-07T09:30:00,instagram,"Courier says delayed, can you check my shipment?",open
+T833,9723471350,2026-12-10T05:30:00,instagram,where is my order?? still showing packed,open
+T834,9874466265,2026-12-15T20:30:00,instagram,"Delivered to wrong flat, please help",open
+T835,9617504883,2026-12-10T14:30:00,email,Got my box but one bottle leaked during transit,open
+T836,8083260153,2026-12-14T19:30:00,whatsapp,Got my box but one bottle leaked during transit,open
+T837,7011214027,2026-12-11T03:30:00,email,"Courier says delayed, can you check my shipment?",open
+T838,7095515220,2026-12-09T16:30:00,whatsapp,Got my box but one bottle leaked during transit,open
+T839,8037876214,2026-12-08T02:30:00,whatsapp,Got my box but one bottle leaked during transit,open
+T840,7012593548,2026-12-14T21:30:00,instagram,Can I change my delivery address before dispatch?,open
+T841,8878472595,2026-12-09T14:30:00,instagram,Missing Instant Coffee jar from my split shipment,open
+T842,9154630791,2026-12-10T00:30:00,whatsapp,Got my box but one bottle leaked during transit,open
+T843,9058380289,2026-12-16T15:30:00,email,Order shipped over a week ago and still not delivered!,open
+T844,9940795724,2026-12-16T05:30:00,email,Refund not received yet for returned parcel,open
+T845,9048348789,2026-12-07T16:30:00,instagram,"Courier never called and marked RTO, please resend or refund",open
+T846,9957594954,2026-12-11T02:30:00,email,Got my box but one bottle leaked during transit,open
+T847,9751049700,2026-12-10T05:30:00,instagram,App says delivered but security guard doesn't have it,open
+T848,9819089547,2026-12-16T05:30:00,instagram,"Placed an order on guest checkout with another number, can you check?",open
+T849,9793867651,2026-12-09T06:30:00,instagram,Order shipped over a week ago and still not delivered!,resolved
+T850,8898601536,2026-12-09T01:30:00,email,Where is my coffee order? Taking too long,open
+T851,9852252510,2026-12-16T20:30:00,instagram,Got my box but one bottle leaked during transit,resolved
+T852,8024549957,2026-12-12T21:30:00,whatsapp,App says delivered but security guard doesn't have it,open
+T853,8024425698,2026-12-07T03:30:00,whatsapp,Got my box but one bottle leaked during transit,open
+T854,9832239787,2026-12-10T00:30:00,instagram,"Placed an order on guest checkout with another number, can you check?",open
+T855,7013572449,2026-12-09T03:30:00,instagram,Missing Instant Coffee jar from my split shipment,open
+T856,8068855317,2026-12-12T18:30:00,email,Missing Instant Coffee jar from my split shipment,open
+T857,8842953449,2026-12-10T08:30:00,email,Please reship my returned order to office address,open
+T858,7055216582,2026-12-11T16:30:00,instagram,App says delivered but security guard doesn't have it,open
+T859,8021473631,2026-12-13T12:30:00,email,Order got returned to origin without a delivery attempt!,resolved
+T860,9858531807,2026-12-08T21:30:00,whatsapp,"Placed an order on guest checkout with another number, can you check?",open
+T861,9756155870,2026-12-10T01:30:00,whatsapp,"Courier never called and marked RTO, please resend or refund",open
+T862,9170907415,2026-12-12T00:30:00,email,"Delivered to wrong flat, please help",open
+T863,9819263592,2026-12-15T12:30:00,whatsapp,"Delivered to wrong flat, please help",open
+T864,8847470696,2026-12-11T08:30:00,whatsapp,Missing Instant Coffee jar from my split shipment,open
+T865,9986154619,2026-12-12T21:30:00,email,Can I change my delivery address before dispatch?,open
+T866,9756512970,2026-12-07T14:30:00,whatsapp,"Need this before the weekend, please dispatch asap",open
+T867,9182071012,2026-12-10T20:30:00,instagram,"Tracking hasn't updated in 4 days, where is my parcel?",open
+T868,7012015146,2026-12-13T05:30:00,instagram,App says delivered but security guard doesn't have it,open
+T869,8810519081,2026-12-10T17:30:00,whatsapp,"Courier never called and marked RTO, please resend or refund",open
+T870,9169315721,2026-12-13T08:30:00,whatsapp,Missing Instant Coffee jar from my split shipment,open
+T871,9716019723,2026-12-09T22:30:00,email,App says delivered but security guard doesn't have it,open
+T872,7035421340,2026-12-08T20:30:00,whatsapp,"Delivered to wrong flat, please help",open
+T873,9850751522,2026-12-14T12:30:00,instagram,"Placed an order on guest checkout with another number, can you check?",open
+T874,9672330652,2026-12-07T05:30:00,whatsapp,App says delivered but security guard doesn't have it,open
+T875,9159667548,2026-12-07T18:30:00,email,App says delivered but security guard doesn't have it,open
+T876,8027904479,2026-12-14T04:30:00,email,"Hi, placed my order 2 days ago, has it shipped yet?",resolved
+T877,9744590103,2026-12-13T14:30:00,email,"Tracking hasn't updated in 4 days, where is my parcel?",open
+T878,9955145882,2026-12-14T20:30:00,email,Can I change my delivery address before dispatch?,open
+T879,9929203775,2026-12-16T20:30:00,whatsapp,Can I change my delivery address before dispatch?,resolved
+T880,9046521017,2026-12-13T15:30:00,email,"Delivered to wrong flat, please help",open
+T881,9716944806,2026-12-15T00:30:00,instagram,Got my box but one bottle leaked during transit,open
+T882,9839343051,2026-12-09T06:30:00,whatsapp,Missing Instant Coffee jar from my split shipment,open
+T883,9956136184,2026-12-16T09:30:00,instagram,"Tracking hasn't updated in 4 days, where is my parcel?",resolved
+T884,9018555490,2026-12-12T06:30:00,instagram,"Delivered to wrong flat, please help",open
+T885,9673517457,2026-12-11T12:30:00,instagram,Missing Instant Coffee jar from my split shipment,open
+T886,9743255208,2026-12-14T02:30:00,email,Missing Instant Coffee jar from my split shipment,open
+T887,8892480684,2026-12-08T06:30:00,email,"Tracking hasn't updated in 4 days, where is my parcel?",open
+T888,9086389621,2026-12-11T00:30:00,instagram,"Delivered to wrong flat, please help",open
+T889,7066147413,2026-12-12T05:30:00,email,"Tracking hasn't updated in 4 days, where is my parcel?",open
+T890,9875866125,2026-12-09T03:30:00,instagram,Missing Instant Coffee jar from my split shipment,open
+T891,9174098404,2026-12-09T12:30:00,whatsapp,"Courier says delayed, can you check my shipment?",resolved
+T892,7083003165,2026-12-12T22:30:00,email,App says delivered but security guard doesn't have it,open
+T893,7086918194,2026-12-16T15:30:00,whatsapp,where is my order?? still showing packed,open
+T894,9766227868,2026-12-14T11:30:00,instagram,Missing Instant Coffee jar from my split shipment,open
+T895,8840006115,2026-12-10T09:30:00,whatsapp,Got my box but one bottle leaked during transit,resolved
+T896,9845126937,2026-12-13T18:30:00,instagram,Missing Instant Coffee jar from my split shipment,resolved
+T897,9887446637,2026-12-11T15:30:00,instagram,"Delivered to wrong flat, please help",open
+T898,9830421134,2026-12-14T09:30:00,instagram,Missing Instant Coffee jar from my split shipment,open
+T899,7091229215,2026-12-15T00:30:00,instagram,App says delivered but security guard doesn't have it,open
+T900,8095103759,2026-12-15T18:30:00,email,"Courier never called and marked RTO, please resend or refund",open
+T901,9926001148,2026-12-15T01:30:00,whatsapp,Where is my coffee order? Taking too long,open
+T902,9683886264,2026-12-08T07:30:00,whatsapp,Got my box but one bottle leaked during transit,open
+T903,9079778090,2026-12-09T10:30:00,instagram,Missing Instant Coffee jar from my split shipment,open
+T904,8023784189,2026-12-10T01:30:00,whatsapp,Order shipped over a week ago and still not delivered!,open
+T905,9027367982,2026-12-14T14:30:00,instagram,"Delivered to wrong flat, please help",open
+T906,9190368892,2026-12-12T16:30:00,whatsapp,Please reship my returned order to office address,open
+T907,9046521017,2026-12-13T03:30:00,email,Got my box but one bottle leaked during transit,open
+T908,9699173310,2026-12-10T03:30:00,instagram,Got my box but one bottle leaked during transit,resolved
+T909,7055663504,2026-12-12T06:30:00,whatsapp,App says delivered but security guard doesn't have it,open
+T910,9617158964,2026-12-14T17:30:00,whatsapp,Got my box but one bottle leaked during transit,open
+T911,9155969427,2026-12-08T17:30:00,email,Missing Instant Coffee jar from my split shipment,open
+T912,8061415639,2026-12-11T11:30:00,email,Got my box but one bottle leaked during transit,open
+T913,9874867764,2026-12-11T01:30:00,instagram,"Courier says delayed, can you check my shipment?",open
+T914,7098156981,2026-12-12T03:30:00,instagram,"Courier never called and marked RTO, please resend or refund",open
+T915,9843887260,2026-12-11T09:30:00,email,"Placed an order on guest checkout with another number, can you check?",open
+T916,8853282519,2026-12-14T09:30:00,instagram,Missing Instant Coffee jar from my split shipment,open
+T917,8877553449,2026-12-07T04:30:00,email,where is my order?? still showing packed,open
+T918,8089921825,2026-12-12T19:30:00,email,Can I change my delivery address before dispatch?,resolved
+T919,9067539664,2026-12-13T19:30:00,whatsapp,"Tracking hasn't updated in 4 days, where is my parcel?",open
+T920,7067437983,2026-12-11T10:30:00,whatsapp,Got my box but one bottle leaked during transit,open
+T921,9852252510,2026-12-16T17:30:00,email,Got my box but one bottle leaked during transit,open
+T922,8840006115,2026-12-14T17:30:00,whatsapp,Got my box but one bottle leaked during transit,open
+T923,9874816930,2026-12-16T13:30:00,instagram,App says delivered but security guard doesn't have it,open
+T924,9189491358,2026-12-09T05:30:00,instagram,App says delivered but security guard doesn't have it,open
+T925,8041776042,2026-12-10T09:30:00,whatsapp,"Courier says delayed, can you check my shipment?",open
+T926,9651419377,2026-12-11T02:30:00,whatsapp,Can I change my delivery address before dispatch?,open
+T927,9099125104,2026-12-11T08:30:00,email,Missing Instant Coffee jar from my split shipment,open
+T928,9672798280,2026-12-09T08:30:00,instagram,Missing Instant Coffee jar from my split shipment,open
+T929,9863716109,2026-12-11T08:30:00,email,Got my box but one bottle leaked during transit,open
+T930,7012360869,2026-12-14T08:30:00,whatsapp,Got my box but one bottle leaked during transit,open
+T931,9814829328,2026-12-08T02:30:00,instagram,"Need this before the weekend, please dispatch asap",resolved
+T932,9740422131,2026-12-16T02:30:00,instagram,"Tracking hasn't updated in 4 days, where is my parcel?",open
+T933,7034212438,2026-12-07T17:30:00,whatsapp,App says delivered but security guard doesn't have it,open
+T934,9716944806,2026-12-09T14:30:00,instagram,"Delivered to wrong flat, please help",open
+T935,9858159495,2026-12-13T10:30:00,email,App says delivered but security guard doesn't have it,resolved
+T936,8024549957,2026-12-07T07:30:00,instagram,Missing Instant Coffee jar from my split shipment,open
+T937,9187520871,2026-12-16T14:30:00,whatsapp,"Courier says delayed, can you check my shipment?",open
+T938,9981196891,2026-12-16T22:30:00,email,Got my box but one bottle leaked during transit,open
+T939,9070187134,2026-12-15T02:30:00,email,"Delivered to wrong flat, please help",open
+T940,9877953702,2026-12-12T03:30:00,instagram,App says delivered but security guard doesn't have it,resolved
+T941,9749610713,2026-12-10T03:30:00,email,Got my box but one bottle leaked during transit,open
+T942,9715030656,2026-12-16T04:30:00,instagram,"Delivered to wrong flat, please help",open
+T943,9812857534,2026-12-09T14:30:00,whatsapp,Order shipped over a week ago and still not delivered!,resolved
+T944,9778937715,2026-12-11T08:30:00,email,Got my box but one bottle leaked during transit,open
+T945,8095635854,2026-12-10T16:30:00,email,App says delivered but security guard doesn't have it,resolved
+T946,9014029896,2026-12-13T03:30:00,whatsapp,Can I change my delivery address before dispatch?,resolved
+T947,9170272338,2026-12-08T00:30:00,email,Order shipped over a week ago and still not delivered!,open
+T948,8074591581,2026-12-13T01:30:00,email,where is my order?? still showing packed,open
+T949,9963555958,2026-12-09T09:30:00,instagram,Where is my coffee order? Taking too long,open
+T950,9763709411,2026-12-10T14:30:00,whatsapp,App says delivered but security guard doesn't have it,resolved
+T951,9940795724,2026-12-11T09:30:00,instagram,"Courier never called and marked RTO, please resend or refund",open
+T952,9716944806,2026-12-15T13:30:00,email,Missing Instant Coffee jar from my split shipment,open
+T953,9135845654,2026-12-09T07:30:00,email,App says delivered but security guard doesn't have it,resolved
+T954,9186530610,2026-12-16T03:30:00,whatsapp,"Hi, placed my order 2 days ago, has it shipped yet?",open
+T955,9067539664,2026-12-12T01:30:00,instagram,Where is my coffee order? Taking too long,open
+T956,9049941076,2026-12-10T18:30:00,email,"Tracking hasn't updated in 4 days, where is my parcel?",open
+T957,8085559709,2026-12-15T19:30:00,email,Missing Instant Coffee jar from my split shipment,open
+T958,8039456839,2026-12-08T19:30:00,whatsapp,Got my box but one bottle leaked during transit,open
+T959,8821171324,2026-12-09T04:30:00,instagram,"Delivered to wrong flat, please help",open
+T960,9875082784,2026-12-16T16:30:00,whatsapp,Got my box but one bottle leaked during transit,open
+T961,9723256033,2026-12-15T14:30:00,email,Missing Instant Coffee jar from my split shipment,open
+T962,9968081584,2026-12-09T17:30:00,whatsapp,"Tracking hasn't updated in 4 days, where is my parcel?",resolved
+T963,8011426681,2026-12-10T07:30:00,whatsapp,App says delivered but security guard doesn't have it,open
+T964,9794825240,2026-12-09T04:30:00,instagram,"Delivered to wrong flat, please help",open
+T965,9977368341,2026-12-10T10:30:00,instagram,App says delivered but security guard doesn't have it,open
+T966,9856016278,2026-12-10T12:30:00,instagram,"Delivered to wrong flat, please help",open
+T967,8861918014,2026-12-13T19:30:00,instagram,App says delivered but security guard doesn't have it,open
+T968,9669611267,2026-12-07T05:30:00,instagram,"Courier never called and marked RTO, please resend or refund",open
+T969,9859062358,2026-12-15T14:30:00,instagram,"Placed an order on guest checkout with another number, can you check?",open
+T970,8895279753,2026-12-15T03:30:00,whatsapp,"Delivered to wrong flat, please help",resolved
+T971,8024549957,2026-12-13T11:30:00,instagram,Missing Instant Coffee jar from my split shipment,open
+T972,9962578474,2026-12-09T02:30:00,email,Got my box but one bottle leaked during transit,open
+T973,9110177485,2026-12-08T22:30:00,whatsapp,Can I change my delivery address before dispatch?,resolved
+T974,9625583513,2026-12-09T04:30:00,instagram,App says delivered but security guard doesn't have it,open
+T975,8814763962,2026-12-08T18:30:00,email,"Tracking hasn't updated in 4 days, where is my parcel?",resolved
+T976,8829490032,2026-12-11T13:30:00,email,Please reship my returned order to office address,open
+T977,9181182754,2026-12-16T02:30:00,instagram,"Delivered to wrong flat, please help",open
+T978,9193028933,2026-12-10T00:30:00,whatsapp,Missing Instant Coffee jar from my split shipment,resolved
+T979,9131342979,2026-12-13T07:30:00,email,"Delivered to wrong flat, please help",resolved
+T980,9844761123,2026-12-10T20:30:00,whatsapp,Got my box but one bottle leaked during transit,open
+T981,9980756306,2026-12-07T23:30:00,instagram,"Courier says delayed, can you check my shipment?",resolved
+T982,9817262753,2026-12-12T06:30:00,email,"Tracking hasn't updated in 4 days, where is my parcel?",open
+T983,9890289825,2026-12-12T00:30:00,whatsapp,"Placed an order on guest checkout with another number, can you check?",open
+T984,9121185304,2026-12-11T18:30:00,instagram,Order got returned to origin without a delivery attempt!,open
+T985,7038057963,2026-12-09T05:30:00,email,Please reship my returned order to office address,open
+T986,9889325488,2026-12-12T04:30:00,instagram,Missing Instant Coffee jar from my split shipment,resolved
+T987,8012424427,2026-12-07T00:30:00,whatsapp,Order shipped over a week ago and still not delivered!,open
+T988,9952986242,2026-12-16T22:30:00,instagram,Got my box but one bottle leaked during transit,resolved
+T989,9850553589,2026-12-10T22:30:00,instagram,"Delivered to wrong flat, please help",open
+T990,8043890818,2026-12-10T19:30:00,whatsapp,"Hi, placed my order 2 days ago, has it shipped yet?",resolved
+T991,7048879526,2026-12-07T18:30:00,whatsapp,"Hi, placed my order 2 days ago, has it shipped yet?",open
+T992,9079832839,2026-12-07T15:30:00,instagram,Got my box but one bottle leaked during transit,open
+T993,9778937715,2026-12-13T22:30:00,instagram,Got my box but one bottle leaked during transit,open
+T994,9647068976,2026-12-10T14:30:00,instagram,"Courier says delayed, can you check my shipment?",resolved
+T995,8029839622,2026-12-16T07:30:00,email,"Courier says delayed, can you check my shipment?",open
+T996,9924838185,2026-12-14T11:30:00,email,"Hi, placed my order 2 days ago, has it shipped yet?",open
+T997,8020832179,2026-12-12T16:30:00,instagram,Got my box but one bottle leaked during transit,resolved
+T998,9933586265,2026-12-13T11:30:00,whatsapp,Got my box but one bottle leaked during transit,open
+T999,9955341767,2026-12-09T22:30:00,instagram,Got my box but one bottle leaked during transit,resolved
+T1000,9128459539,2026-12-16T07:30:00,email,Please reship my returned order to office address,resolved

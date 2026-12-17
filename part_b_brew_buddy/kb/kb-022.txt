@@ -1,0 +1,3 @@
+- id: kb-022
+  topic: products
+  text: Coffee origin and roast: Daily Brew uses 100% AA-grade Arabica beans from shade-grown estates in Chikmagalur, Karnataka (1,150–1,350 m elevation). Beans are small-batch drum roasted weekly in Bengaluru to a medium-dark profile with the exact roast date stamped on every pack.

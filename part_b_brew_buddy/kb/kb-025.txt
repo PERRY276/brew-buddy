@@ -1,0 +1,3 @@
+- id: kb-025
+  topic: health-safety
+  text: Nutrition and diet compatibility: per 200 ml bottle, Classic Cold Brew has ~5 kcal, 0 g sugar, 0 g fat, and <1 g carbs; Hazelnut Cold Brew has ~6 kcal and 0 g sugar; 1 cup black Instant Coffee (2 g) has ~4 kcal. All three are suitable for keto and intermittent fasting when consumed black.

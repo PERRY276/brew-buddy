@@ -1,0 +1,3 @@
+- id: kb-032
+  topic: orders
+  text: Support hours and response SLA: human support agents are available Monday to Saturday, 9:30 AM–7:00 PM IST via WhatsApp, Instagram DM, and support@dailybrew.in. Urgent tickets for leaking, damaged, or missing items are prioritized within 4 business hours.

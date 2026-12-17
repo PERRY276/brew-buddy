@@ -1,0 +1,3 @@
+- id: kb-019
+  topic: caffeine
+  text: Daily Brew currently does not offer decaf coffee. General adult caffeine guidance from food safety authorities is up to 400 mg/day, which equals roughly two 200 ml bottles of Daily Brew cold brew—consult a doctor if you are caffeine-sensitive.

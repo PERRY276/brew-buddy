@@ -1,0 +1,81 @@
+{
+  "id": "hazelnut-cold-brew-6pk",
+  "title": "Daily Brew Hazelnut Cold Brew, 200 ml × 6 pack",
+  "subtitle": "Roasted hazelnut aroma · 100% Chikmagalur Arabica · Zero added sugar",
+  "badge": "Fan Favourite",
+  "price_inr": 599,
+  "mrp_inr": 660,
+  "pack_info": "6 × 200 ml Ready-to-Drink Glass Bottles",
+  "accent_color": "#8b5a2b",
+  "hero_visual": {
+    "tag": "ROASTED HAZELNUT",
+    "bottle_label": "HAZELNUT",
+    "volume": "200 ml × 6",
+    "tasting_notes": ["Toasted Hazelnut", "Cocoa", "Velvety Finish"]
+  },
+  "benefits": [
+    {
+      "icon": "🌰",
+      "title": "Real Roasted Hazelnut Aroma",
+      "description": "Infused with natural hazelnut extract—dessert-like nutty aroma without syrupy sweetness."
+    },
+    {
+      "icon": "⚡",
+      "title": "150 mg Crisp Cold-Steeped Caffeine",
+      "description": "Balanced energy for workdays, commutes, or pre-gym focus without acidic bite."
+    },
+    {
+      "icon": "🥛",
+      "title": "Pairs Effortlessly With Milk",
+      "description": "Tastes great black over ice or turned into a 30-second iced hazelnut latte with almond or dairy milk."
+    }
+  ],
+  "ingredients": "RO Purified Water, 100% Single-Origin Arabica Coffee (Chikmagalur, Karnataka), Natural Roasted Hazelnut Flavour Extract. Allergen notice: contains natural tree-nut (hazelnut) extract.",
+  "how_to_serve": [
+    "Refrigerate at 2–6°C for at least 3 hours before drinking.",
+    "Shake gently to blend the natural hazelnut aromatics.",
+    "Pour over ice as-is, or mix 2:1 with chilled oat/almond milk for a cafe-style hazelnut latte."
+  ],
+  "faqs": [
+    {
+      "q": "Is it sweet like flavoured coffee syrups?",
+      "a": "No—it has zero added sugar and no artificial sweeteners. You get warm toasted hazelnut aroma with crisp unsweetened coffee."
+    },
+    {
+      "q": "Is it safe for someone with a tree-nut allergy?",
+      "a": "It uses natural hazelnut flavour extract, so customers with tree-nut allergies should check the bottle allergen notice or avoid it."
+    },
+    {
+      "q": "How long can I store it after opening?",
+      "a": "Keep refrigerated at 2–6°C and finish within 7 days of opening (90 days unopened)."
+    },
+    {
+      "q": "Can I use coupon BREW15 on this pack?",
+      "a": "Yes! Orders above ₹499 qualify for BREW15 (15% off), unless another bundle promo is already applied."
+    }
+  ],
+  "reviews": {
+    "average_rating": 4.9,
+    "total_count": 218,
+    "items": [
+      {
+        "author": "Siddharth P.",
+        "city": "Pune",
+        "rating": 5,
+        "text": "Smells unreal the moment you pop the cap. Zero sugar makes it an everyday staple."
+      },
+      {
+        "author": "Meera N.",
+        "city": "Hyderabad",
+        "rating": 5,
+        "text": "Over ice with a splash of oat milk, this beats every café hazelnut iced coffee."
+      },
+      {
+        "author": "Karan D.",
+        "city": "Gurugram",
+        "rating": 5,
+        "text": "Ordered twice already. Not cloying at all—clean coffee taste first, hazelnut second."
+      }
+    ]
+  }
+}

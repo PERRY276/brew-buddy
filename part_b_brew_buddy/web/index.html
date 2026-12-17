@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily Brew · Brew Buddy AI</title>
+  <link rel="stylesheet" href="/shared/theme.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="db-header">
+    <div class="db-container db-header-inner">
+      <div class="db-brand-row">
+        <a href="/store/" class="db-brand">
+          <span class="db-brand-dot" aria-hidden="true"></span>
+          <span>DAILY BREW</span>
+        </a>
+        <span class="db-pill">40-Entry KB · BM25 + Router</span>
+      </div>
+      <nav class="db-nav" aria-label="Daily Brew Workspace">
+        <a href="/store/" class="db-nav-link">Store</a>
+        <a href="/assistant/" class="db-nav-link active">Brew Buddy AI</a>
+        <a href="/support/" class="db-nav-link">Support Ops</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="db-container db-stack">
+    <!-- KPI Summary from Live Eval (unchanged base component) -->
+    <section class="kpi-grid" aria-label="Brew Buddy Optimization Summary">
+      <div class="db-card kpi-card">
+        <span class="kpi-label">Total Token Savings</span>
+        <strong id="kpi-tok-sav" class="kpi-value">—</strong>
+      </div>
+      <div class="db-card kpi-card">
+        <span class="kpi-label">Est. Cost / 1,000 Qs</span>
+        <strong id="kpi-cost-1k" class="kpi-value">—</strong>
+      </div>
+      <div class="db-card kpi-card">
+        <span class="kpi-label">Eval Quality (Judge)</span>
+        <strong id="kpi-quality" class="kpi-value">—</strong>
+      </div>
+      <div class="db-card kpi-card">
+        <span class="kpi-label">KB Size</span>
+        <strong id="kpi-kb-count" class="kpi-value">40 entries</strong>
+      </div>
+    </section>
+
+    <!-- Professional Brew Buddy Chat Window -->
+    <section class="db-card chat-shell" aria-label="Brew Buddy Chat">
+      <div class="chat-topbar">
+        <div class="chat-identity">
+          <div class="bb-avatar" aria-hidden="true">BB</div>
+          <div>
+            <h1 class="chat-title">Brew Buddy</h1>
+            <p class="chat-status">
+              <span class="status-dot" aria-hidden="true"></span>
+              Online · Coffee, recipes, nutrition &amp; orders
+            </p>
+          </div>
+        </div>
+        <div class="chat-controls">
+          <label class="toggle-label">
+            <input type="checkbox" id="show-metrics-toggle" checked />
+            Metrics
+          </label>
+          <label class="toggle-label">
+            <input type="checkbox" id="use-cache-toggle" checked />
+            Cache
+          </label>
+          <button type="button" id="clear-chat-btn" class="clear-btn">Clear Chat</button>
+        </div>
+      </div>
+
+      <!-- Scrollable Conversation Feed -->
+      <div id="chat-messages" class="chat-messages" aria-live="polite"></div>
+
+      <!-- Suggested Prompts + Multiline Composer -->
+      <div class="chat-composer-wrap">
+        <div class="prompt-chips">
+          <button type="button" class="chip-btn" data-q="How do I make cold brew at home?">Cold brew recipe</button>
+          <button type="button" class="chip-btn" data-q="cold brew kitne din chalega?">Shelf life (Hinglish)</button>
+          <button type="button" class="chip-btn" data-q="Is it okay to drink coffee during pregnancy?">Pregnancy safety</button>
+          <button type="button" class="chip-btn" data-q="My order hasn't arrived yet, where is it?">Track my order</button>
+          <button type="button" class="chip-btn" data-q="Who won the IPL?">Off-topic test</button>
+        </div>
+
+        <form id="chat-form" class="chat-composer">
+          <textarea
+            id="chat-input"
+            rows="1"
+            maxlength="500"
+            placeholder="Message Brew Buddy... (Enter to send, Shift+Enter for new line)"
+            aria-label="Message Brew Buddy"
+          ></textarea>
+          <div class="composer-right">
+            <span id="char-count" class="char-count">0/500</span>
+            <button type="submit" id="chat-send-btn" class="db-btn send-btn">Send</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Evaluation Benchmark Table with Mobile Horizontal Scrollbar (unchanged base component) -->
+    <section class="db-card">
+      <div class="section-head">
+        <div>
+          <h2>15-Question Benchmark &amp; Token Cost Report</h2>
+          <p class="muted">Live Gemini comparison loaded from <code>token_cost_report.csv</code>.</p>
+        </div>
+        <span id="report-meta" class="db-pill">Loading...</span>
+      </div>
+      <div id="report-table-wrap"></div>
+    </section>
+  </main>
+
+  <script src="/shared/table_slider.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

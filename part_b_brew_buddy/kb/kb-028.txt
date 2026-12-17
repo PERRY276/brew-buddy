@@ -1,0 +1,3 @@
+- id: kb-028
+  topic: orders
+  text: Refund timelines by payment method: once approved, UPI refunds arrive in 24–48 hours; credit/debit card and netbanking refunds take 5–7 business days depending on your bank. For Cash on Delivery (COD) orders, we send a payout link to collect your UPI/bank details and settle within 3–5 business days.

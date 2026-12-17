@@ -1,0 +1,3 @@
+- id: kb-014
+  topic: offers
+  text: Use coupon code BREW15 at checkout for a flat 15% discount on orders above ₹499. During active bundle sales, Buy 2 Get 1 Free applies automatically on 6-pack cold brew bundles; coupon codes cannot be stacked with bundle offers.

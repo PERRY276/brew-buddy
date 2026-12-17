@@ -1,0 +1,3 @@
+- id: kb-034
+  topic: storage
+  text: Shelf life of beans and instant coffee: Roasted Coffee Beans (250 g) stay best for 6 months unopened in a cool dark cupboard and should be finished within 4 weeks after opening. Freeze-Dried Instant Coffee (100 g) has an 18-month unopened shelf life and lasts 3 months once opened if kept moisture-free.

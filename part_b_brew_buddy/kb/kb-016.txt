@@ -1,0 +1,3 @@
+- id: kb-016
+  topic: orders
+  text: Order cancellation or delivery address changes can only be made within 2 hours of placing the order or before it is dispatched. Share your order number so our support team can check dispatch status and update it.

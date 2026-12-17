@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily Brew · Support Ops (WISMO)</title>
+  <link rel="stylesheet" href="/shared/theme.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Unified Daily Brew Navigation -->
+  <header class="db-header">
+    <div class="db-container db-header-inner">
+      <div class="db-brand-row">
+        <a href="/store/" class="db-brand">
+          <span class="db-brand-dot" aria-hidden="true"></span>
+          <span>DAILY BREW</span>
+        </a>
+        <span class="db-pill">Support Ops · SQLite Indexed</span>
+      </div>
+      <nav class="db-nav" aria-label="Daily Brew Workspace">
+        <a href="/store/" class="db-nav-link">Store</a>
+        <a href="/assistant/" class="db-nav-link">Brew Buddy AI</a>
+        <a href="/support/" class="db-nav-link active">Support Ops</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="db-container db-stack">
+    <!-- Order Search Card (mobile-tuned full width) -->
+    <section class="db-card search-card" aria-label="Customer Order Lookup">
+      <div class="search-head">
+        <div>
+          <h1>“Where is my order?” Lookup</h1>
+          <p class="muted">Search by phone number, order ID (<code>DB10231</code>), or AWB (<code>DL883201</code>) — newest first.</p>
+        </div>
+      </div>
+      <form id="search-form" class="search-form">
+        <input
+          id="search-input"
+          type="text"
+          placeholder="Phone, order ID (DB10231), or AWB..."
+          aria-label="Search customer orders"
+        />
+        <div class="search-actions">
+          <button type="submit" class="db-btn">Search</button>
+          <button type="button" id="clear-search-btn" class="db-btn db-btn-secondary" hidden>Clear</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- KPI Strip (2x2 on 375px mobile, 4x1 on desktop) -->
+    <section class="kpi-grid" aria-label="Support metrics">
+      <div class="db-card kpi-card">
+        <span class="kpi-label">Total Orders</span>
+        <strong id="kpi-orders" class="kpi-value">—</strong>
+      </div>
+      <div class="db-card kpi-card">
+        <span class="kpi-label">Open Tickets</span>
+        <strong id="kpi-tickets" class="kpi-value">—</strong>
+      </div>
+      <div class="db-card kpi-card kpi-warn">
+        <span class="kpi-label">Shipped &gt;7d (Pending)</span>
+        <strong id="kpi-delayed" class="kpi-value">—</strong>
+      </div>
+      <div class="db-card kpi-card kpi-alert">
+        <span class="kpi-label">&gt;1 Open Ticket Cust.</span>
+        <strong id="kpi-multi" class="kpi-value">—</strong>
+      </div>
+    </section>
+
+    <!-- Search Results Panel (with bounded horizontal table slider) -->
+    <section id="search-section" class="db-card" hidden>
+      <div class="panel-header">
+        <h2 id="search-heading">Search Results</h2>
+        <span id="search-meta" class="muted"></span>
+      </div>
+      <div id="search-results" class="table-mount"></div>
+    </section>
+
+    <!-- Tickets & Delayed Shipments Panel -->
+    <section class="db-card">
+      <div class="panel-header">
+        <div class="tabs" role="tablist">
+          <button type="button" class="tab active" data-tab="tickets">Tickets &amp; Replies</button>
+          <button type="button" class="tab" data-tab="flagged">Flagged Only</button>
+          <button type="button" class="tab" data-tab="delayed">Delayed (&gt;7d)</button>
+        </div>
+        <span id="tickets-count-badge" class="muted"></span>
+      </div>
+
+      <!-- Ticket Filters -->
+      <div id="ticket-filters-bar" class="filters-bar">
+        <input
+          id="filter-q"
+          type="search"
+          class="filter-input"
+          placeholder="Filter ticket ID, name, phone, message..."
+          aria-label="Filter tickets"
+        />
+        <select id="filter-status" class="filter-select" aria-label="Ticket status">
+          <option value="open" selected>Status: Open</option>
+          <option value="resolved">Status: Resolved</option>
+          <option value="all">Status: All</option>
+        </select>
+        <select id="filter-channel" class="filter-select" aria-label="Channel">
+          <option value="all" selected>All Channels</option>
+          <option value="whatsapp">WhatsApp</option>
+          <option value="email">Email</option>
+          <option value="instagram">Instagram</option>
+        </select>
+        <select id="filter-order-status" class="filter-select" aria-label="Latest order status">
+          <option value="all" selected>All Order Statuses</option>
+          <option value="packed">Order: Packed</option>
+          <option value="shipped">Order: Shipped</option>
+          <option value="delivered">Order: Delivered</option>
+          <option value="returned">Order: Returned</option>
+        </select>
+        <select id="filter-flag" class="filter-select" aria-label="Ticket flag">
+          <option value="all" selected>All Flags</option>
+          <option value="any">Any Flagged</option>
+          <option value="delayed_7d">Shipped &gt;7d</option>
+          <option value="multi_open">&gt;1 Open Ticket</option>
+        </select>
+        <button type="button" id="reset-filters-btn" class="db-btn db-btn-secondary">Reset</button>
+      </div>
+
+      <div id="tickets-list" class="tickets-stack"></div>
+
+      <!-- Ticket Pagination -->
+      <div id="tickets-pagination" class="pagination-bar" hidden>
+        <div class="pagination-info">
+          <span id="pagination-summary" class="muted"></span>
+          <label class="page-size-label">
+            Per page:
+            <select id="page-size-select" class="filter-select" aria-label="Tickets per page">
+              <option value="5">5</option>
+              <option value="8" selected>8</option>
+              <option value="15">15</option>
+              <option value="25">25</option>
+            </select>
+          </label>
+        </div>
+        <div id="pagination-controls" class="pagination-controls"></div>
+      </div>
+
+      <div id="delayed-list" class="table-mount" hidden></div>
+    </section>
+  </main>
+
+  <script src="/shared/table_slider.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

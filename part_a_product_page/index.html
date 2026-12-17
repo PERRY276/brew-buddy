@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily Brew · Store</title>
+  <link rel="stylesheet" href="/shared/theme.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Config-driven Offer Banner (automatically hidden outside start_date..end_date) -->
+  <div id="offer-banner" class="offer-banner" hidden role="region" aria-label="Promotional Offer">
+    <div class="offer-inner">
+      <span id="offer-headline" class="offer-headline"></span>
+      <button id="offer-code-btn" class="offer-code-btn" type="button" title="Copy coupon code">
+        <span id="offer-code"></span>
+      </button>
+      <span id="offer-subtext" class="offer-subtext"></span>
+    </div>
+  </div>
+
+  <!-- Unified Daily Brew Navigation -->
+  <header class="db-header">
+    <div class="db-container db-header-inner">
+      <div class="db-brand-row">
+        <a href="/store/" class="db-brand">
+          <span class="db-brand-dot" aria-hidden="true"></span>
+          <span>DAILY BREW</span>
+        </a>
+        <button type="button" id="bag-open-btn" class="bag-pill" aria-label="Open shopping bag">
+          Bag (<span id="bag-count">0</span>)
+        </button>
+      </div>
+      <nav class="db-nav" aria-label="Daily Brew Workspace">
+        <a href="/store/" class="db-nav-link active">Store</a>
+        <a href="/assistant/" class="db-nav-link">Brew Buddy AI</a>
+        <a href="/support/" class="db-nav-link">Support Ops</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="db-container page-main">
+    <div id="error-box" class="error-box" hidden></div>
+
+    <!-- STORE CATALOG VIEW (shown when no ?product=... is selected) -->
+    <div id="store-catalog-view" hidden>
+      <section class="store-hero">
+        <div class="store-hero-copy">
+          <span class="badge">Freshly Steeped · Pan-India Chilled Delivery</span>
+          <h1 id="store-headline" class="store-title"></h1>
+          <p id="store-subtext" class="store-subtitle"></p>
+          <div class="store-perks">
+            <span class="perk-chip">Free shipping ₹499+</span>
+            <span class="perk-chip">Zero added sugar</span>
+            <span class="perk-chip">100% Arabica</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="catalog-section">
+        <div class="catalog-head">
+          <h2 class="section-title">Shop Cold Brew Packs</h2>
+          <div id="catalog-filters" class="catalog-filters" role="group" aria-label="Filter products">
+            <button type="button" class="filter-pill active" data-cat="all">All</button>
+            <button type="button" class="filter-pill" data-cat="Classic">Classic</button>
+            <button type="button" class="filter-pill" data-cat="Flavoured">Flavoured</button>
+          </div>
+        </div>
+        <div id="catalog-grid" class="catalog-grid"></div>
+      </section>
+    </div>
+
+    <!-- DEDICATED SINGLE PRODUCT PAGE (shown only when ?product=classic or ?product=hazelnut) -->
+    <div id="product-detail-view" hidden>
+      <div class="breadcrumb-row">
+        <a href="/store/" id="back-to-store-link" class="back-link">← Back to Store</a>
+        <span id="product-crumb" class="muted-crumb"></span>
+      </div>
+
+      <!-- Hero & Purchase Card -->
+      <section id="product-hero" class="hero-grid" aria-live="polite">
+        <div class="product-visual" id="product-visual">
+          <span id="visual-tag" class="visual-tag"></span>
+          <div class="bottle-card">
+            <div class="bottle-brand">DAILY BREW</div>
+            <div id="visual-label" class="bottle-name"></div>
+            <div id="visual-volume" class="bottle-vol"></div>
+          </div>
+          <div id="tasting-notes" class="notes-row"></div>
+        </div>
+
+        <div class="product-info">
+          <span id="product-badge" class="badge"></span>
+          <h1 id="product-title" class="product-title"></h1>
+          <p id="product-subtitle" class="product-subtitle"></p>
+
+          <div class="rating-inline">
+            <span id="rating-stars" class="stars"></span>
+            <span id="rating-summary" class="rating-summary"></span>
+          </div>
+
+          <div class="price-row">
+            <span id="price-current" class="price-current"></span>
+            <span id="price-mrp" class="price-mrp"></span>
+            <span id="price-savings" class="price-savings"></span>
+          </div>
+          <p id="pack-info" class="pack-info"></p>
+
+          <div class="cta-row">
+            <div class="qty-control" aria-label="Quantity">
+              <button type="button" id="qty-dec" class="qty-btn" aria-label="Decrease quantity">−</button>
+              <span id="qty-val" class="qty-val">1</span>
+              <button type="button" id="qty-inc" class="qty-btn" aria-label="Increase quantity">+</button>
+            </div>
+            <button type="button" id="add-to-cart-btn" class="cta-btn">Add to Bag</button>
+          </div>
+          <p id="cart-feedback" class="cart-feedback" aria-live="polite"></p>
+        </div>
+      </section>
+
+      <!-- 3 Benefits -->
+      <section class="section-card">
+        <h2 class="section-title">Why You'll Love It</h2>
+        <div id="benefits-list" class="benefits-grid"></div>
+      </section>
+
+      <!-- Ingredients & How to Serve -->
+      <section class="two-col-section">
+        <article class="section-card">
+          <h2 class="section-title">Ingredients</h2>
+          <p id="ingredients-text" class="body-copy"></p>
+        </article>
+        <article class="section-card">
+          <h2 class="section-title">How to Serve</h2>
+          <ol id="serve-steps" class="serve-list"></ol>
+        </article>
+      </section>
+
+      <!-- 4 FAQs -->
+      <section class="section-card">
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <div id="faq-list" class="faq-list"></div>
+      </section>
+
+      <!-- Reviews Block -->
+      <section class="section-card" id="reviews-section">
+        <div class="reviews-header">
+          <h2 class="section-title">Customer Reviews</h2>
+          <span id="reviews-pill" class="reviews-pill"></span>
+        </div>
+        <div id="reviews-list" class="reviews-grid"></div>
+      </section>
+    </div>
+
+    <!-- Connected Brew Buddy Quick-Ask (Part B integration) -->
+    <section class="section-card buddy-widget" aria-label="Ask Brew Buddy">
+      <div class="reviews-header">
+        <h2 class="section-title">Need Help? Ask Brew Buddy</h2>
+        <a href="/assistant/" class="switch-pill">Open AI Console →</a>
+      </div>
+      <div class="quick-prompts">
+        <button type="button" class="quick-chip" data-q="How much caffeine is in one bottle of cold brew?">Caffeine per bottle?</button>
+        <button type="button" class="quick-chip" data-q="How long does the cold brew last after opening?">Storage after opening?</button>
+        <button type="button" class="quick-chip" data-q="Can I use coupon code BREW15 on a Buy 2 Get 1 Free cold brew bundle?">Coupon BREW15 rules?</button>
+      </div>
+      <form id="store-chat-form" class="store-chat-form">
+        <input id="store-chat-input" type="text" placeholder="Ask about nutrition, allergens, delivery, or brewing..." />
+        <button type="submit" id="store-chat-send" class="db-btn">Ask</button>
+      </form>
+      <div id="store-chat-reply" class="store-chat-reply" hidden></div>
+    </section>
+  </main>
+
+  <!-- Slide-Over Shopping Bag Drawer -->
+  <div id="bag-backdrop" class="bag-backdrop" hidden></div>
+  <aside id="bag-drawer" class="bag-drawer" hidden aria-label="Shopping Bag">
+    <div class="bag-header">
+      <h2>Your Bag</h2>
+      <button type="button" id="bag-close-btn" class="bag-close-btn" aria-label="Close bag">✕</button>
+    </div>
+    <div id="bag-items" class="bag-items"></div>
+    <div id="bag-footer" class="bag-footer"></div>
+  </aside>
+
+  <footer class="site-footer db-container">
+    <p>Rendered from JSON · Use <code>?product=classic</code>, <code>?product=hazelnut</code>, or <code>?date=2027-01-10</code> · Connected to <a href="/assistant/">Brew Buddy AI</a> &amp; <a href="/support/">Support Ops</a>.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

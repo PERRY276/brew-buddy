@@ -1,0 +1,3 @@
+- id: kb-012
+  topic: brewing
+  text: For hot brewing Daily Brew Beans in a French press or pour-over, use 1 g coffee per 15 ml water (e.g., 15 g coffee to 225 ml water) at 92–96°C and steep for 4 minutes before pressing or pouring.

@@ -1,0 +1,13 @@
+{
+  "active_offer": {
+    "id": "winter-brew-2026",
+    "headline": "Flat 15% OFF orders above ₹499",
+    "code": "BREW15",
+    "subtext": "Plus free chilled shipping across India",
+    "start_date": "2026-12-01",
+    "end_date": "2026-12-31",
+    "bg_color": "#1c130d",
+    "text_color": "#fdf8f2",
+    "accent_color": "#f59e0b"
+  }
+}

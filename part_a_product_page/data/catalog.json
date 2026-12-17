@@ -1,0 +1,16 @@
+{
+  "store_headline": "Small-Batch Chikmagalur Cold Brew, Delivered Chilled",
+  "store_subtext": "16-hour slow steep · 100% single-origin Arabica · Zero added sugar",
+  "products": [
+    {
+      "slug": "classic",
+      "file": "data/classic_cold_brew.json",
+      "category": "Classic"
+    },
+    {
+      "slug": "hazelnut",
+      "file": "data/hazelnut_cold_brew.json",
+      "category": "Flavoured"
+    }
+  ]
+}

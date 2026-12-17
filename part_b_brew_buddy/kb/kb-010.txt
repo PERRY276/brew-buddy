@@ -1,0 +1,3 @@
+- id: kb-010
+  topic: brewing
+  text: How to serve Daily Brew Cold Brew bottles: chill well, shake gently before opening, and pour over ice. Our 200 ml bottles are ready-to-drink (no dilution needed), though you can add a splash of milk or oat milk if preferred.

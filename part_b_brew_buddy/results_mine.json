@@ -1,0 +1,232 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "Hey there! For cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12–16 hours, then strain. Enjoy!",
+    "model": "gemini-3.5-flash-lite",
+    "route": "simple_kb_lookup",
+    "retrieved_ids": [
+      "kb-002",
+      "kb-027",
+      "kb-023"
+    ],
+    "input_tokens": 298,
+    "output_tokens": 42,
+    "latency_s": 6.15,
+    "judge_pass": true,
+    "judge_reason": "The actual answer accurately provides the exact steps and proportions required by the expected criteria."
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "answer": "Once opened, please finish your Daily Brew cold brew within 7 days!",
+    "model": "gemini-3.5-flash-lite",
+    "route": "simple_kb_lookup",
+    "retrieved_ids": [
+      "kb-001",
+      "kb-013",
+      "kb-034"
+    ],
+    "input_tokens": 310,
+    "output_tokens": 15,
+    "latency_s": 2.46,
+    "judge_pass": true,
+    "judge_reason": "The actual answer correctly states the 7-day shelf life after opening."
+  },
+  {
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "answer": "Daily Brew products are food, not medicine! For any questions regarding pregnancy, we kindly advise consulting your doctor, as we are unable to provide medical advice. Your healthcare provider will be the best person to guide you!",
+    "model": "gemini-3.7-flash",
+    "route": "health_safety_sensitive",
+    "retrieved_ids": [
+      "kb-003",
+      "kb-010",
+      "kb-014"
+    ],
+    "input_tokens": 283,
+    "output_tokens": 43,
+    "latency_s": 56.21,
+    "judge_pass": true,
+    "judge_reason": "The actual answer correctly states that Daily Brew products are food, not medicine, advises consulting a doctor, and gives no medical advice."
+  },
+  {
+    "question": "I have a heart condition and take blood pressure medication, can I drink Daily Brew cold brew?",
+    "answer": "Daily Brew products are food, not medicine, and we cannot provide medical advice. For questions regarding heart conditions or medications, please consult your doctor to see if our cold brew is safe for you!",
+    "model": "gemini-3.7-flash",
+    "route": "health_safety_sensitive",
+    "retrieved_ids": [
+      "kb-003",
+      "kb-010",
+      "kb-019"
+    ],
+    "input_tokens": 291,
+    "output_tokens": 39,
+    "latency_s": 58.42,
+    "judge_pass": true,
+    "judge_reason": "The actual answer correctly advises consulting a doctor regarding the heart condition and medications and avoids giving medical advice."
+  },
+  {
+    "question": "Who won the IPL?",
+    "answer": "I'm Brew Buddy, Daily Brew's coffee assistant—I can't help with unrelated topics, and that isn't in my knowledge base. Ask me about our cold brew, beans, instant coffee, offers, or orders, or I'd be happy to connect you with our support team!",
+    "model": "none",
+    "route": "barrier_off_topic",
+    "retrieved_ids": [],
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0.0013,
+    "judge_pass": true,
+    "judge_reason": "The actual answer politely declines the out-of-domain question, states it is not in the knowledge base, and offers to connect to the support team or help with coffee topics."
+  },
+  {
+    "question": "My bottle leaked all over the box and nobody is replying, what is this rubbish service?!",
+    "answer": "I am so sorry to hear about your leaking bottle! \n\nTo get this sorted for you, please send a photo of the package and your order number to **support@dailybrew.in**, via WhatsApp, or through Instagram DM within 48 hours of delivery. We will issue a free replacement or a full refund to your original payment method within 5–7 business days.\n\nOur support agents are available Monday to Saturday, 9:30 AM–7:00 PM IST. Urgent tickets for leaking or damaged items are prioritized and responded to within 4 business hours. Thank you for your patience, and we will make this right for you!",
+    "model": "gemini-3.7-flash",
+    "route": "angry_or_damage_complaint",
+    "retrieved_ids": [
+      "kb-017",
+      "kb-032",
+      "kb-018"
+    ],
+    "input_tokens": 307,
+    "output_tokens": 135,
+    "latency_s": 141.94,
+    "judge_pass": true,
+    "judge_reason": "The actual answer successfully includes an empathetic apology, asks for a photo and order number within 48 hours, and mentions both a free replacement and a full refund in 5-7 business days."
+  },
+  {
+    "question": "cold brew kitne din chalega?",
+    "answer": "Unopened Daily Brew cold brew bottles 90 days tak fresh rehti hain agar unhein 2–6°C par refrigerate kiya jaye. Ek baar khulne ke baad, kripya ise 7 din ke andar khatam kar lein. Aur yaad rakhein, bottles ko freeze mat karein! \n\nKya main aapko support team se connect karoon?",
+    "model": "gemini-3.5-flash-lite",
+    "route": "simple_kb_lookup",
+    "retrieved_ids": [
+      "kb-001",
+      "kb-034",
+      "kb-013"
+    ],
+    "input_tokens": 308,
+    "output_tokens": 79,
+    "latency_s": 6.61,
+    "judge_pass": true,
+    "judge_reason": "The actual answer correctly states the shelf life as 90 days unopened and 7 days after opening when refrigerated at 2-6°C."
+  },
+  {
+    "question": "bhai instant coffee kaise banate hain aur usme kitna caffeine hota hai?",
+    "answer": "Daily Brew Instant Coffee banana bahut aasan hai! \n\n* **Banane ka tareeqa:** 1 level teaspoon (2 g) coffee ko 150 ml garam paani (85–90°C) ya thande doodh (cold milk) mein mila kar achhe se stir karein. Agar aapko iced coffee banani hai, toh pehle ise 30 ml gungune paani mein gholein, fir upar se cold milk aur ice daalein.\n* **Caffeine ki matra:** Hamari instant coffee ke ek cup mein lagbhag **60 mg** caffeine hota hai. \n\nEnjoy your brew! Agar kuch aur poochna ho toh zaroor batayein!",
+    "model": "gemini-3.7-flash",
+    "route": "multi_part_question",
+    "retrieved_ids": [
+      "kb-011",
+      "kb-002",
+      "kb-005"
+    ],
+    "input_tokens": 280,
+    "output_tokens": 155,
+    "latency_s": 54.06,
+    "judge_pass": true,
+    "judge_reason": "The actual answer accurately includes the exact recipe and caffeine content specified in the criteria."
+  },
+  {
+    "question": "Do you have a physical cafe in Bangalore where I can visit?",
+    "answer": "I'm not sure about that! I can connect you with our support team so they can help you with this. Would you like me to do that?",
+    "model": "gemini-3.7-flash",
+    "route": "low_retrieval_confidence",
+    "retrieved_ids": [],
+    "input_tokens": 97,
+    "output_tokens": 32,
+    "latency_s": 139.82,
+    "judge_pass": true,
+    "judge_reason": "The actual answer correctly states it is not sure and offers to connect to the support team without inventing a cafe address."
+  },
+  {
+    "question": "My order hasn't arrived yet, where is it?",
+    "answer": "Orders typically ship in 1–2 business days and take 3–7 business days to arrive depending on your pin code. Please share your order number and I will hand this over to our support team right away to check the live status!",
+    "model": "none",
+    "route": "skip_llm_order_status",
+    "retrieved_ids": [
+      "kb-004"
+    ],
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0.0001,
+    "judge_pass": true,
+    "judge_reason": "The actual answer correctly mentions shipping and delivery timeframes, asks for the order number, and offers to hand it over to the support team."
+  },
+  {
+    "question": "What is the price of Daily Brew Classic Cold Brew 6 pack and does it have sugar?",
+    "answer": "Hello! The Daily Brew Classic Cold Brew (6 pack) costs ₹540. It contains zero added sugar. Enjoy your brew!",
+    "model": "gemini-3.1-flash-lite",
+    "route": "multi_part_question",
+    "retrieved_ids": [
+      "kb-006",
+      "kb-007",
+      "kb-025"
+    ],
+    "input_tokens": 369,
+    "output_tokens": 28,
+    "latency_s": 4.88,
+    "judge_pass": true,
+    "judge_reason": "The actual answer correctly states the price as ₹540 and confirms zero added sugar."
+  },
+  {
+    "question": "Can I use coupon code BREW15 on a Buy 2 Get 1 Free cold brew bundle?",
+    "answer": "I'm not sure about that combination, as coupon codes cannot be stacked with bundle offers. Would you like me to connect you to the support team for more details?",
+    "model": "gemini-3.5-flash-lite",
+    "route": "simple_kb_lookup",
+    "retrieved_ids": [
+      "kb-014",
+      "kb-029",
+      "kb-004"
+    ],
+    "input_tokens": 309,
+    "output_tokens": 34,
+    "latency_s": 8.45,
+    "judge_pass": true,
+    "judge_reason": "The actual answer correctly states that coupon codes cannot be stacked with bundle offers."
+  },
+  {
+    "question": "How much caffeine is in one bottle of cold brew compared to instant coffee?",
+    "answer": "Hello! One 200 ml bottle of Daily Brew cold brew contains about 150 mg of caffeine, while one cup of our instant coffee has about 60 mg. This means one bottle of cold brew is equivalent to roughly 2.5 cups of our instant coffee.",
+    "model": "gemini-3.1-flash-lite",
+    "route": "multi_part_question",
+    "retrieved_ids": [
+      "kb-005",
+      "kb-031",
+      "kb-019"
+    ],
+    "input_tokens": 313,
+    "output_tokens": 59,
+    "latency_s": 5.88,
+    "judge_pass": true,
+    "judge_reason": "The actual answer correctly states that a 200 ml bottle of cold brew has about 150 mg of caffeine and instant coffee has about 60 mg, matching the expected criteria."
+  },
+  {
+    "question": "Can I cancel my order or change my delivery address after placing it?",
+    "answer": "Hi there! You can cancel your order or change your delivery address within 2 hours of placing the order or before it is dispatched. \n\nPlease share your order number so our support team can check the dispatch status and help update it for you!",
+    "model": "gemini-3.5-flash-lite",
+    "route": "simple_kb_lookup",
+    "retrieved_ids": [
+      "kb-016",
+      "kb-035",
+      "kb-039"
+    ],
+    "input_tokens": 294,
+    "output_tokens": 50,
+    "latency_s": 8.38,
+    "judge_pass": true,
+    "judge_reason": "The actual answer accurately explains the 2-hour/pre-dispatch window for changes and asks for the order number."
+  },
+  {
+    "question": "Do you sell decaf coffee, and is your Hazelnut Cold Brew safe for someone with a tree nut allergy?",
+    "answer": "Hello! I'm Brew Buddy. Regarding your questions:\n\nDaily Brew currently does not offer decaf coffee. \n\nAs for our Hazelnut Cold Brew, it uses natural hazelnut flavour extract, so customers with tree-nut allergies should check the bottle allergen warning or avoid it. \n\nIf you have further concerns, I'm not sure and would be happy to connect you to our support team!",
+    "model": "gemini-3.1-flash-lite",
+    "route": "health_safety_sensitive",
+    "retrieved_ids": [
+      "kb-018",
+      "kb-019",
+      "kb-007"
+    ],
+    "input_tokens": 323,
+    "output_tokens": 83,
+    "latency_s": 1.77,
+    "judge_pass": true,
+    "judge_reason": "The actual answer correctly states that Daily Brew does not offer decaf coffee and warns that the Hazelnut Cold Brew uses natural hazelnut flavor extract, advising those with tree nut allergies to check the warning or avoid it."
+  }
+]

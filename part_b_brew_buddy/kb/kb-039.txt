@@ -1,0 +1,3 @@
+- id: kb-039
+  topic: orders
+  text: Split shipments for mixed orders: if you ordered both chilled cold brew packs and dry coffee bags/instant jars, your order may arrive in 2 separate boxes so chilled bottles stay insulated. Check your dispatch email for a second AWB before reporting a missing item.

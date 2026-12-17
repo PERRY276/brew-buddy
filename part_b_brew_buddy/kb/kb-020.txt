@@ -1,0 +1,3 @@
+- id: kb-020
+  topic: orders
+  text: Subscriptions and bulk office orders: Daily Brew does not yet have an automated subscription plan on the website, but customers can reorder in 2 clicks or contact support for bulk/office packs of 24+ bottles.
